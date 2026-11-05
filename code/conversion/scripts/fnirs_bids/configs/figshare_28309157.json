@@ -1,0 +1,12 @@
+{
+ "name": "Impact of transcranial alternating current stimulation on psychological stress (fNIRS, tACS and sham)",
+ "exclude_regex": "/S27/\\d{4}-\\d\\d-\\d\\d\\.zip!\\d{4}-\\d\\d-\\d\\d_00[146]/",
+ "known_gaps": [
+  "Three recordings in a whole-day archive inside the S27 folder (about 358 s, 105 s and 5 s) were left out: they cannot be assigned to a participant. The archive's other members are identical copies of the S26 and S27 recordings converted here.",
+  "sub-06 holds extra trigger codes 3-5 at short intervals; they are kept as recorded."
+ ],
+ "events_note": "trial_type is the NIRx trigger code as stored in the source SNIRF stim groups (1 and 2 in all subjects, also 3-5 in sub-06). The release does not state what the codes mean; event durations (10 s) are as stored in the source.",
+ "participants_note": [
+  "The release holds folders for 39 participants; the paper reports 40. Group (tACS or sham) per participant is not given in the release folder structure."
+ ]
+}

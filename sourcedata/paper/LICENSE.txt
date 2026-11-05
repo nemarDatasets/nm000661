@@ -1,0 +1,9 @@
+Paper: Impact of transcranial alternating current stimulation on psychological stress: A functional near-infrared spectroscopy study
+DOI: https://doi.org/10.1371/journal.pone.0319702
+Journal / year: PLoS ONE 2025
+File: 10.1371_journal.pone.0319702.pdf (sha256 31dfb51239d1ae55c0de09f9c6d1d7a3b53b83600b343e8b7766619b64120826, 1981245 bytes)
+Downloaded from: https://pmc-oa-opendata.s3.amazonaws.com/PMC11940684.1/PMC11940684.1.pdf (final URL https://pmc-oa-opendata.s3.amazonaws.com/PMC11940684.1/PMC11940684.1.pdf)
+Version: publishedVersion (PMC)
+Licence: CC-BY (https://creativecommons.org/licenses/by/4.0/); redistribution allowed.
+Source of the licence statement: NCBI PMC Article Datasets on AWS, metadata s3://pmc-oa-opendata/PMC11940684.1/PMC11940684.1.json field "license_code" = 'CC BY' (is_pmc_openaccess true); retrieved 2026-11-05T11:30:58Z.
+The PDF is included unchanged. Please cite the paper; the licence terms above apply to this file.

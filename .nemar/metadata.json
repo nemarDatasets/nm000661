@@ -1,0 +1,72 @@
+{
+  "version": "2.0",
+  "pipeline_stage": "validated",
+  "authors": {
+    "Khan, M. N. Afzal": {}
+  },
+  "related_identifiers": [
+    {
+      "identifier": "10.6084/m9.figshare.28309157",
+      "identifier_type": "DOI",
+      "relation_type": "IsDerivedFrom"
+    },
+    {
+      "identifier": "10.1371/journal.pone.0319702",
+      "identifier_type": "DOI",
+      "relation_type": "IsDescribedBy"
+    },
+    {
+      "identifier": "https://github.com/nemarDatasets/nm000661",
+      "identifier_type": "URL",
+      "relation_type": "IsDescribedBy"
+    },
+    {
+      "identifier": "https://nemar.org/dataset/nm000661",
+      "identifier_type": "URL",
+      "relation_type": "IsDescribedBy"
+    }
+  ],
+  "title": "Impact of transcranial alternating current stimulation on psychological stress (fNIRS, tACS and sham)",
+  "license": "CC-BY-4.0",
+  "dataset_type": "raw",
+  "resource_type_general": "Dataset",
+  "modalities": [
+    "nirs"
+  ],
+  "resource_type_specific": "fNIRS Dataset",
+  "sizes": [
+    "87.74 MB (79 files)"
+  ],
+  "formats": [
+    ".json",
+    ".snirf",
+    ".tsv"
+  ],
+  "description": "This dataset contains functional near-infrared spectroscopy (fNIRS) recordings from participants receiving either transcranial alternating current stimulation (tACS) or sham stimulation, collected to study effects on psychological stress. It is a BIDS-NIRS (SNIRF) conversion of a public figshare release, comprising 78 recordings from 39 participants acquired with a NIRx device at 760 and 850 nm.",
+  "methods_description": "Continuous-wave fNIRS was recorded with a NIRx system at wavelengths of 760 and 850 nm. Raw CW intensity data were converted to SNIRF/BIDS-NIRS without filtering, resampling, or rescaling. Stimulus events were retained in per-run events files.",
+  "keywords": [
+    {
+      "term": "fNIRS"
+    },
+    {
+      "term": "transcranial alternating current stimulation"
+    },
+    {
+      "term": "tACS"
+    },
+    {
+      "term": "sham stimulation"
+    },
+    {
+      "term": "Stress, Psychological",
+      "subject_scheme": "MeSH",
+      "value_uri": "http://id.nlm.nih.gov/mesh/D013315"
+    },
+    {
+      "term": "Spectroscopy, Near-Infrared",
+      "subject_scheme": "MeSH",
+      "value_uri": "http://id.nlm.nih.gov/mesh/D019265"
+    }
+  ],
+  "source_hash": "ec608a6f80e1fa18049033ca18ec22f9a1df1a64122e549a25c592a9d6c7c5bd"
+}

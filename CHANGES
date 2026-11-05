@@ -1,3 +1,9 @@
+1.0.2
+  - sourcedata/figshare_28309157/ unchanged (1 files).
+  - code/, code/qc/ refreshed; code/processing/ (config.py + fnirs_pipeline.py, one-command fNIRS processing) added or refreshed.
+  - Name changed to "fNIRS of psychological stress with transcranial alternating current stimulation and sham (Khan et al. 2025)" (was "Impact of transcranial alternating current stimulation on psychological stress (fNIRS, tACS and sham)").
+  - code/review/conv_subject_map.tsv moved to sourcedata/subject_map.tsv (participant-code mapping only in sourcedata).
+
 1.0.1
   - sourcedata/ added: the original release files exactly as downloaded (1 files, 821,994,983 bytes; 0 left out by the privacy screen), with sha256/md5 manifest, repository checksum checks, licence and retrieval notes (sourcedata/README).
   - code/ added: converter snapshot e51079b965, dataset config, census inputs, run.sh, gate/QC scripts, review and gate reports.

@@ -1,0 +1,271 @@
+{
+ "nm": "nm000661",
+ "written_utc": "2026-11-08T17:02:29Z",
+ "matched_against": {
+  "repo": "nemarDatasets/nm000661",
+  "branch": "main",
+  "sha": "90189a36354d041e6ade925ecae79d24761ec04d",
+  "commit_date": "2026-11-05T22:31:38+00:00",
+  "commit_subject": "Update NEMAR metadata (pipeline: validated) [skip ci]",
+  "cloned_utc": "2026-11-08T15:49:38Z",
+  "method": "fresh git clone --depth 1 --filter=blob:limit=2m of main (text files only), read-only"
+ },
+ "document": {
+  "k": 0,
+  "doi": "10.1371/journal.pone.0319702",
+  "title": "Impact of transcranial alternating current stimulation on psychological stress: A functional near-infrared spectroscopy study",
+  "source_kind": "deposit sourcedata/paper copy (PDF)",
+  "source_url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC11940684.1/PMC11940684.1.pdf",
+  "indexed_text": "text/nm000661__0.txt",
+  "kind": "paper",
+  "first_author": "M. N. Afzal Khan",
+  "year": 2025,
+  "licence_of_this_copy": "CC-BY (https://creativecommons.org/licenses/by/4.0/); redistribution allowed.",
+  "plain_text": "text/nm000661.txt",
+  "meta": "text/nm000661.meta.json"
+ },
+ "association": {
+  "verdict": "confirmed",
+  "evidence": [
+   {
+    "what": "data statement",
+    "paper": "data DOI 10.6084/m9.figshare.28309157",
+    "deposit": "ReferencesAndLinks doi:10.6084/m9.figshare.28309157 and doi:10.1371/journal.pone.0319702",
+    "quote": "The DOI for the data is: 10.6084/m9.figshare.28309157.",
+    "location": "page 1",
+    "source": "https://pmc-oa-opendata.s3.amazonaws.com/PMC11940684.1/PMC11940684.1.pdf [deposit sourcedata/paper copy (PDF); paper doi:10.1371/journal.pone.0319702; page 1, paragraph 2 of text/nm000661__0.txt]"
+   },
+   {
+    "what": "N",
+    "paper": "40 participants (tACS and control groups)",
+    "deposit": "39 sub-* folders (78 recordings)",
+    "quote": "Forty volunteers were randomly assigned to two groups: the tACS and the control.",
+    "location": "page 1",
+    "source": "https://pmc-oa-opendata.s3.amazonaws.com/PMC11940684.1/PMC11940684.1.pdf [deposit sourcedata/paper copy (PDF); paper doi:10.1371/journal.pone.0319702; page 1, paragraph 4 of text/nm000661__0.txt]"
+   },
+   {
+    "what": "task",
+    "paper": "Stroop colour-word task as stressor, before and after tACS or sham",
+    "deposit": "TaskName unknown, 2 recordings per subject",
+    "quote": "Illustration of the Stroop Color-Word Task utilized as a stressor in this study",
+    "location": "page 5",
+    "source": "https://pmc-oa-opendata.s3.amazonaws.com/PMC11940684.1/PMC11940684.1.pdf [deposit sourcedata/paper copy (PDF); paper doi:10.1371/journal.pone.0319702; page 5, paragraph 20 of text/nm000661__0.txt]"
+   },
+   {
+    "what": "device",
+    "paper": "NIRx NIRSport2, 8 emitters, 7 detectors over PFC, 760/850 nm, 10.17 Hz",
+    "deposit": "NIRx Medizintechnik GmbH, NIRSport 2, 8 src, 7 det, 20 pairs, 760/850 nm, 10.1725 Hz",
+    "quote": "Seven detectors and eight emitters were utilized to record brain activity in the prefrontal cortex region.",
+    "location": "page 5",
+    "source": "https://pmc-oa-opendata.s3.amazonaws.com/PMC11940684.1/PMC11940684.1.pdf [deposit sourcedata/paper copy (PDF); paper doi:10.1371/journal.pone.0319702; page 5, paragraph 20 of text/nm000661__0.txt]"
+   },
+   {
+    "what": "authors",
+    "paper": "Khan M.N.A., Badr Y., Prasad S.M., Tariq U., ... (American University of Sharjah)",
+    "deposit": "Authors: Khan, M. N. Afzal (figshare creator)"
+   },
+   {
+    "what": "dates",
+    "paper": "PLOS ONE, March 2025",
+    "deposit": "figshare record 2025"
+   }
+  ],
+  "note": "the release holds folders for 39 of the 40 participants"
+ },
+ "fields": [
+  {
+   "fact": "device.make",
+   "deposit": {
+    "value": "NIRx Medizintechnik GmbH",
+    "file": "sub-01/nirs/sub-01_task-unknown_run-1_nirs.json (Manufacturer; 1 distinct value(s) over 78 sidecars)"
+   },
+   "paper": {
+    "value": "NIRx",
+    "quote": "The fNIRS signals were acquired using a single-phase continuous wave fNIRS device, NIR - Sport2 system from NIRx Medical Technologies.",
+    "location": "page 6",
+    "source": "https://pmc-oa-opendata.s3.amazonaws.com/PMC11940684.1/PMC11940684.1.pdf [deposit sourcedata/paper copy (PDF); paper doi:10.1371/journal.pone.0319702; page 6, paragraph 21 of text/nm000661__0.txt]"
+   },
+   "verdict": "agree"
+  },
+  {
+   "fact": "device.model",
+   "deposit": null,
+   "paper": {
+    "value": "NIRSport2",
+    "quote": "The fNIRS signals were acquired using a single-phase continuous wave fNIRS device, NIR - Sport2 system from NIRx Medical Technologies.",
+    "location": "page 6",
+    "source": "https://pmc-oa-opendata.s3.amazonaws.com/PMC11940684.1/PMC11940684.1.pdf [deposit sourcedata/paper copy (PDF); paper doi:10.1371/journal.pone.0319702; page 6, paragraph 21 of text/nm000661__0.txt]"
+   },
+   "verdict": "fill",
+   "note": "written 'NIR - Sport2' in the PDF text"
+  },
+  {
+   "fact": "device.wavelengths_nm",
+   "deposit": {
+    "value": [
+     760,
+     850
+    ],
+    "file": "sub-01/nirs/sub-01_task-unknown_run-1_channels.tsv (wavelength_nominal column)"
+   },
+   "paper": {
+    "value": [
+     760,
+     850
+    ],
+    "quote": "The system utilized two distinct wave lengths: 760 nm and 850 nm.",
+    "location": "page 6",
+    "source": "https://pmc-oa-opendata.s3.amazonaws.com/PMC11940684.1/PMC11940684.1.pdf [deposit sourcedata/paper copy (PDF); paper doi:10.1371/journal.pone.0319702; page 6, paragraph 21 of text/nm000661__0.txt]"
+   },
+   "verdict": "agree"
+  },
+  {
+   "fact": "device.sampling_rate_hz",
+   "deposit": {
+    "value": 10.1725,
+    "file": "sub-01/nirs/sub-01_task-unknown_run-1_nirs.json (SamplingFrequency; 1 distinct value(s) over 78 sidecars)"
+   },
+   "paper": {
+    "value": 10.17,
+    "quote": "The study involved sampling brain signals (fNIRS data) at a frequency of 10.17 Hz.",
+    "location": "page 6",
+    "source": "https://pmc-oa-opendata.s3.amazonaws.com/PMC11940684.1/PMC11940684.1.pdf [deposit sourcedata/paper copy (PDF); paper doi:10.1371/journal.pone.0319702; page 6, paragraph 21 of text/nm000661__0.txt]"
+   },
+   "verdict": "agree"
+  },
+  {
+   "fact": "placement.n_sources",
+   "deposit": {
+    "value": 8,
+    "file": "sub-01/nirs/sub-01_task-unknown_run-1_nirs.json (NIRSSourceOptodeCount; 1 distinct value(s) over 78 sidecars)"
+   },
+   "paper": {
+    "value": 8,
+    "quote": "Seven detectors and eight emitters were utilized to record brain activity in the prefrontal cortex region.",
+    "location": "page 5",
+    "source": "https://pmc-oa-opendata.s3.amazonaws.com/PMC11940684.1/PMC11940684.1.pdf [deposit sourcedata/paper copy (PDF); paper doi:10.1371/journal.pone.0319702; page 5, paragraph 20 of text/nm000661__0.txt]"
+   },
+   "verdict": "agree"
+  },
+  {
+   "fact": "placement.n_detectors",
+   "deposit": {
+    "value": 7,
+    "file": "sub-01/nirs/sub-01_task-unknown_run-1_nirs.json (NIRSDetectorOptodeCount; 1 distinct value(s) over 78 sidecars)"
+   },
+   "paper": {
+    "value": 7,
+    "quote": "Seven detectors and eight emitters were utilized to record brain activity in the prefrontal cortex region.",
+    "location": "page 5",
+    "source": "https://pmc-oa-opendata.s3.amazonaws.com/PMC11940684.1/PMC11940684.1.pdf [deposit sourcedata/paper copy (PDF); paper doi:10.1371/journal.pone.0319702; page 5, paragraph 20 of text/nm000661__0.txt]"
+   },
+   "verdict": "agree"
+  },
+  {
+   "fact": "placement.regions",
+   "deposit": null,
+   "paper": {
+    "value": [
+     "prefrontal cortex"
+    ],
+    "quote": "Seven detectors and eight emitters were utilized to record brain activity in the prefrontal cortex region.",
+    "location": "page 5",
+    "source": "https://pmc-oa-opendata.s3.amazonaws.com/PMC11940684.1/PMC11940684.1.pdf [deposit sourcedata/paper copy (PDF); paper doi:10.1371/journal.pone.0319702; page 5, paragraph 20 of text/nm000661__0.txt]"
+   },
+   "verdict": "fill",
+   "note": "analysis focuses on the DLPFC"
+  },
+  {
+   "fact": "placement.system",
+   "deposit": {
+    "value": "Other (mm)",
+    "file": "sub-01/nirs/sub-01_coordsystem.json (NIRSCoordinateSystem / Units)"
+   },
+   "paper": {
+    "value": "10-20",
+    "quote": "The selection of this reference point was based on the International 10-20 System, which ensures accurate placement of the electrodes.",
+    "location": "page 6",
+    "source": "https://pmc-oa-opendata.s3.amazonaws.com/PMC11940684.1/PMC11940684.1.pdf [deposit sourcedata/paper copy (PDF); paper doi:10.1371/journal.pone.0319702; page 6, paragraph 21 of text/nm000661__0.txt]"
+   },
+   "verdict": "fill"
+  },
+  {
+   "fact": "placement.anchors_10_20",
+   "deposit": null,
+   "paper": {
+    "value": [
+     "Fpz"
+    ],
+    "quote": "The FpZ area of the brain || was selected as the reference point to ensure precise positioning on the prefrontal cortex.",
+    "location": "page 5 ; page 6",
+    "source": "https://pmc-oa-opendata.s3.amazonaws.com/PMC11940684.1/PMC11940684.1.pdf [deposit sourcedata/paper copy (PDF); paper doi:10.1371/journal.pone.0319702; page 5, paragraph 20 of text/nm000661__0.txt] ; https://pmc-oa-opendata.s3.amazonaws.com/PMC11940684.1/PMC11940684.1.pdf [deposit sourcedata/paper copy (PDF); paper doi:10.1371/journal.pone.0319702; page 6, paragraph 21 of text/nm000661__0.txt]"
+   },
+   "verdict": "fill",
+   "note": "sentence split by a figure caption across a page break"
+  },
+  {
+   "fact": "participants.n",
+   "deposit": {
+    "value": 39,
+    "file": "sub-* folders (39); participants.tsv rows 39"
+   },
+   "paper": {
+    "value": 40,
+    "quote": "A total of 40 individuals, consisting of both male (n = 25) and female (n = 15) participants, who were either employed or enrolled as students at the American University of Sharjah, took part in this research.",
+    "location": "page 4",
+    "source": "https://pmc-oa-opendata.s3.amazonaws.com/PMC11940684.1/PMC11940684.1.pdf [deposit sourcedata/paper copy (PDF); paper doi:10.1371/journal.pone.0319702; page 4, paragraph 17 of text/nm000661__0.txt]"
+   },
+   "verdict": "disagree",
+   "note": "randomly assigned to tACS and control (sham) groups; the deposit has 39 subjects"
+  },
+  {
+   "fact": "participants.population",
+   "deposit": null,
+   "paper": {
+    "value": "adults",
+    "quote": "who were either employed or enrolled as students at the American University of Sharjah, took part in this research.",
+    "location": "page 4",
+    "source": "https://pmc-oa-opendata.s3.amazonaws.com/PMC11940684.1/PMC11940684.1.pdf [deposit sourcedata/paper copy (PDF); paper doi:10.1371/journal.pone.0319702; page 4, paragraph 17 of text/nm000661__0.txt]"
+   },
+   "verdict": "fill",
+   "note": "university employees and students"
+  }
+ ],
+ "ethics": {
+  "committee": {
+   "value": "Institutional Review Board (IRB) of the American University of Sharjah",
+   "quote": "after obtaining authorization from the Institutional Review Board (IRB) of the American University of Sharjah",
+   "location": "page 4",
+   "source": "https://pmc-oa-opendata.s3.amazonaws.com/PMC11940684.1/PMC11940684.1.pdf [deposit sourcedata/paper copy (PDF); paper doi:10.1371/journal.pone.0319702; page 4, paragraph 17 of text/nm000661__0.txt]"
+  },
+  "protocol_number": null,
+  "consent": {
+   "value": "signed consent form before the experiment",
+   "quote": "A consent form was signed before the experiment commenced.",
+   "location": "page 4",
+   "source": "https://pmc-oa-opendata.s3.amazonaws.com/PMC11940684.1/PMC11940684.1.pdf [deposit sourcedata/paper copy (PDF); paper doi:10.1371/journal.pone.0319702; page 4, paragraph 17 of text/nm000661__0.txt]"
+  }
+ },
+ "name_check": {
+  "name": "fNIRS of psychological stress with transcranial alternating current stimulation and sham (Khan et al. 2025)",
+  "parsed": {
+   "surname": "Khan",
+   "year": 2025
+  },
+  "document_first_author": "M. N. Afzal Khan",
+  "document_year": 2025,
+  "mismatches": []
+ },
+ "_paperenrich": {
+  "written_by": "paperenrich writer lane (subagent 9150a19c)",
+  "screen": "fnirs_bids.enrich.screen_generated (dataset forbidden tokens)",
+  "withheld_paths": [],
+  "copy_licence": "CC-BY",
+  "quotes": "as matched",
+  "NIRSPlacementScheme_rule": {
+   "class": "descriptive",
+   "why": "custom/relative placement: short description from the facts-lane placement facts"
+  },
+  "cap_rule": "no holder fact"
+ }
+}

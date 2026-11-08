@@ -2,8 +2,8 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "fNIRS of psychological stress with transcranial alternating current stimulation and sham (Khan et al. 2025)",
-  "description": "Functional near-infrared spectroscopy (fNIRS) recordings from 39 participants in a study of psychological stress under transcranial alternating current stimulation (tACS) or sham stimulation. Data were acquired with a NIRx system at 760 and 850 nm and are provided as BIDS-NIRS (SNIRF) files with event markers. The dataset supports analysis of how tACS affects stress-related cortical hemodynamics.",
-  "methods_description": "Continuous-wave fNIRS was recorded with a NIRx device at two wavelengths (760 and 850 nm). Raw CW intensity data were converted to SNIRF without filtering or resampling, with stimulus events stored in events.tsv files. Participants were in either a tACS or a sham stimulation group.",
+  "description": "This dataset contains functional near-infrared spectroscopy (fNIRS) recordings from 39 participants in a study of psychological stress under transcranial alternating current stimulation (tACS) or sham stimulation. Recordings were made over the prefrontal cortex with a NIRx NIRSport2 system (760/850 nm) while participants performed a Stroop colour-word stressor task before and after stimulation. The data are provided in BIDS-NIRS format (SNIRF) with 78 recordings.",
+  "methods_description": "fNIRS was recorded with a NIRx NIRSport2 (8 sources, 7 detectors, 20 channels, 760/850 nm, 10.17 Hz) over the prefrontal cortex, with the montage placed relative to the 10-20 system. Participants were randomly assigned to tACS or sham groups and performed a Stroop colour-word task as a stressor before and after stimulation.",
   "license": "CC-BY-4.0",
   "dataset_type": "raw",
   "authors": {
@@ -14,23 +14,21 @@
       "term": "fNIRS"
     },
     {
-      "term": "Spectroscopy, Near-Infrared",
-      "subject_scheme": "MeSH",
-      "value_uri": "http://id.nlm.nih.gov/mesh/D019265"
-    },
-    {
-      "term": "Transcranial Direct Current Stimulation",
-      "subject_scheme": "MeSH",
-      "value_uri": "http://id.nlm.nih.gov/mesh/D065908"
-    },
-    {
       "term": "transcranial alternating current stimulation"
     },
     {
       "term": "psychological stress"
     },
     {
-      "term": "sham stimulation"
+      "term": "Stroop task"
+    },
+    {
+      "term": "prefrontal cortex"
+    },
+    {
+      "term": "Spectroscopy, Near-Infrared",
+      "subject_scheme": "MeSH",
+      "value_uri": "http://id.nlm.nih.gov/mesh/D019265"
     }
   ],
   "related_identifiers": [
@@ -75,5 +73,5 @@
     ".txt",
     ".zip"
   ],
-  "source_hash": "5601e9ca94d5946905730967fdd6b88ad49cc72a80952f3470312018ff4a1f78"
+  "source_hash": "36d906ca0a5144a239fe68baa69fc03b0887cb81de8de5b72de714f6ec616001"
 }

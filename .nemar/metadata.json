@@ -2,8 +2,8 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "fNIRS of psychological stress with transcranial alternating current stimulation and sham (Khan et al. 2025)",
-  "description": "This dataset contains functional near-infrared spectroscopy (fNIRS) recordings from 39 participants in a study of psychological stress under transcranial alternating current stimulation (tACS) or sham stimulation. Recordings were made over the prefrontal cortex with a NIRx NIRSport2 system (760/850 nm) while participants performed a Stroop colour-word stressor task before and after stimulation. The data are provided in BIDS-NIRS format (SNIRF) with 78 recordings.",
-  "methods_description": "fNIRS was recorded with a NIRx NIRSport2 (8 sources, 7 detectors, 20 channels, 760/850 nm, 10.17 Hz) over the prefrontal cortex, with the montage placed relative to the 10-20 system. Participants were randomly assigned to tACS or sham groups and performed a Stroop colour-word task as a stressor before and after stimulation.",
+  "description": "This dataset contains functional near-infrared spectroscopy (fNIRS) recordings from 39 participants assigned to either transcranial alternating current stimulation (tACS) or sham stimulation. Recordings were acquired over the prefrontal cortex while participants performed a Stroop colour-word stressor task before and after stimulation. It supports investigation of the effect of tACS on psychological stress. The data are provided as BIDS-NIRS (SNIRF) files converted from the public figshare release.",
+  "methods_description": "fNIRS data were acquired with a NIRx NIRSport2 system (8 sources, 7 detectors, 20 channels over prefrontal cortex, 760/850 nm, 10.17 Hz). Each participant had two recordings, before and after tACS or sham stimulation, with a Stroop colour-word task as the stressor. Participants gave written consent under IRB authorization from the American University of Sharjah.",
   "license": "CC-BY-4.0",
   "dataset_type": "raw",
   "authors": {
@@ -29,6 +29,11 @@
       "term": "Spectroscopy, Near-Infrared",
       "subject_scheme": "MeSH",
       "value_uri": "http://id.nlm.nih.gov/mesh/D019265"
+    },
+    {
+      "term": "Stress, Psychological",
+      "subject_scheme": "MeSH",
+      "value_uri": "http://id.nlm.nih.gov/mesh/D013315"
     }
   ],
   "related_identifiers": [
@@ -73,5 +78,11 @@
     ".txt",
     ".zip"
   ],
-  "source_hash": "36d906ca0a5144a239fe68baa69fc03b0887cb81de8de5b72de714f6ec616001"
+  "funding_references": [
+    {
+      "funder_name": "American University of Sharjah",
+      "award_number": "FRG-23-C-E05"
+    }
+  ],
+  "source_hash": "51e5e73277fc0dc18e0cb66e353eb3bc6161a9fd3d7c8fe464220f0a8b616d11"
 }

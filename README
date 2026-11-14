@@ -1,4 +1,6 @@
-# fNIRS of psychological stress with transcranial alternating current stimulation and sham (Khan et al. 2025)
+# fNIRS of Stroop-induced stress before and after tACS or sham stimulation in adults (Khan et al. 2025)
+
+[![Paper DOI](https://img.shields.io/badge/Paper%20DOI-10.1371%2Fjournal.pone.0319702-blue)](https://doi.org/10.1371/journal.pone.0319702)
 
 Private NEMAR copy of a public fNIRS data release, converted to BIDS-NIRS (BIDS 1.10, SNIRF). It is not for publication by this deposit; please obtain and cite the original release.
 

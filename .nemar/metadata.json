@@ -2,8 +2,8 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "fNIRS of Stroop-induced stress before and after tACS or sham stimulation in adults (Khan et al. 2025)",
-  "description": "This dataset contains functional near-infrared spectroscopy (fNIRS) recordings from adults performing a Stroop colour-word task as a psychological stressor, measured before and after transcranial alternating current stimulation (tACS) or sham stimulation. Recordings were acquired over the prefrontal cortex with a NIRx NIRSport2 system at 760 and 850 nm. The data cover 39 participants (78 recordings) and are provided in BIDS-NIRS format (SNIRF).",
-  "methods_description": "fNIRS was recorded with a NIRx NIRSport2 (8 sources, 7 detectors, 20 channels over the prefrontal cortex, 760/850 nm, 10.17 Hz). Participants were randomly assigned to a tACS or sham group and completed a Stroop task as a stressor before and after stimulation. Original SNIRF files were copied into BIDS without filtering or resampling.",
+  "description": "This dataset contains functional near-infrared spectroscopy (fNIRS) recordings of adults over the prefrontal cortex during a Stroop colour-word task used to induce psychological stress. Each participant was recorded before and after transcranial alternating current stimulation (tACS) or sham stimulation. Data were acquired with a NIRx NIRSport2 system at 760 and 850 nm and are provided in BIDS-NIRS (SNIRF) format, covering 39 participants and 78 recordings.",
+  "methods_description": "Recordings used a NIRx NIRSport2 system with 8 sources and 7 detectors (20 channels) placed over the prefrontal cortex relative to the 10-20 system, at wavelengths of 760 and 850 nm and a sampling rate of about 10.17 Hz. Participants performed a Stroop colour-word stressor task before and after tACS or sham stimulation. The study was approved by the Institutional Review Board of the American University of Sharjah, and participants gave written consent.",
   "license": "CC-BY-4.0",
   "dataset_type": "raw",
   "authors": {
@@ -17,23 +17,18 @@
       "term": "transcranial alternating current stimulation"
     },
     {
-      "term": "Stroop task"
-    },
-    {
       "term": "psychological stress"
     },
     {
-      "term": "prefrontal cortex"
+      "term": "Stroop task"
     },
     {
-      "term": "Stress, Psychological",
+      "term": "Prefrontal Cortex",
       "subject_scheme": "MeSH",
-      "value_uri": "http://id.nlm.nih.gov/mesh/D013315"
+      "value_uri": "http://id.nlm.nih.gov/mesh/D017397"
     },
     {
-      "term": "Spectroscopy, Near-Infrared",
-      "subject_scheme": "MeSH",
-      "value_uri": "http://id.nlm.nih.gov/mesh/D019265"
+      "term": "sham stimulation"
     }
   ],
   "related_identifiers": [
@@ -84,5 +79,5 @@
     ".txt",
     ".zip"
   ],
-  "source_hash": "c5740bf085c7c60b2d5016a60eb6dd8d72c37860493a5ea89f579fb1ceb85e52"
+  "source_hash": "b42d944991dd06f2a301f8577d4f71bd081db5f0247dc713a17487f967d1754d"
 }

@@ -2,8 +2,8 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "Impact of transcranial alternating current stimulation on psychological stress (fNIRS, tACS and sham)",
-  "description": "This dataset contains functional near-infrared spectroscopy (fNIRS) recordings from adults performing a Stroop colour-word task as a psychological stressor before and after transcranial alternating current stimulation (tACS) or sham stimulation. Recordings were acquired over the prefrontal cortex with a NIRx NIRSport2 system and are provided in BIDS-NIRS (SNIRF) format for 39 participants (78 recordings). The associated paper reports 40 participants, but the deposited release contains folders for only 39; the data are kept as released. The data support investigation of tACS effects on stress-related prefrontal hemodynamics.",
-  "methods_description": "fNIRS was recorded with a NIRx NIRSport2 (8 sources, 7 detectors, 20 channels, 760/850 nm, 10.17 Hz) over the prefrontal cortex using a montage referenced to the 10-20 system. Participants completed a Stroop task as stressor before and after tACS or sham stimulation, with two recordings per participant. Group assignment (tACS or sham) is not given per participant in the release.",
+  "description": "This dataset contains functional near-infrared spectroscopy (fNIRS) recordings from adults performing a Stroop colour-word task as a psychological stressor, measured before and after transcranial alternating current stimulation (tACS) or sham stimulation. Recordings were made over the prefrontal cortex with a NIRx NIRSport2 system at 760 and 850 nm. The data are a BIDS-NIRS (SNIRF) conversion of a public figshare release and cover 39 participants with 78 recordings.",
+  "methods_description": "fNIRS was recorded with a NIRx NIRSport2 (8 sources, 7 detectors, 20 channels, 760/850 nm, 10.17 Hz) over the prefrontal cortex, with the montage placed relative to the 10-20 system. Participants performed a Stroop colour-word stress task before and after tACS or sham stimulation. The raw continuous-wave intensity data were converted to SNIRF without filtering or resampling.",
   "license": "CC-BY-4.0",
   "dataset_type": "raw",
   "authors": {
@@ -15,6 +15,9 @@
     },
     {
       "term": "transcranial alternating current stimulation"
+    },
+    {
+      "term": "tACS"
     },
     {
       "term": "psychological stress"
@@ -63,7 +66,7 @@
     "nirs"
   ],
   "sizes": [
-    "875 MB (82 files)"
+    "1.69 GB (151 files)"
   ],
   "formats": [
     ".json",

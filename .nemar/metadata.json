@@ -2,8 +2,8 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "Impact of transcranial alternating current stimulation on psychological stress (fNIRS, tACS and sham)",
-  "description": "This dataset contains functional near-infrared spectroscopy (fNIRS) recordings of the prefrontal cortex from adult participants performing a Stroop colour-word task as a psychological stressor before and after transcranial alternating current stimulation (tACS) or sham stimulation. Data were acquired with a NIRx NIRSport2 system (8 sources, 7 detectors, 760/850 nm) and converted to BIDS-NIRS in SNIRF format, covering 39 participants and 78 recordings. It supports investigation of tACS effects on stress-related prefrontal hemodynamics.",
-  "methods_description": "fNIRS was recorded with a NIRx NIRSport2 (8 emitters, 7 detectors, 760 and 850 nm, about 10.17 Hz) over the prefrontal cortex, with the montage placed relative to the 10-20 system. Each participant had two recordings, before and after tACS or sham stimulation, with a Stroop task as stressor. Raw continuous-wave intensity data were converted to SNIRF without filtering or resampling.",
+  "description": "This dataset contains functional near-infrared spectroscopy (fNIRS) recordings from adults performing a Stroop colour-word task as a psychological stressor before and after transcranial alternating current stimulation (tACS) or sham stimulation. Recordings were acquired over the prefrontal cortex with a NIRx NIRSport2 system and are provided in BIDS-NIRS (SNIRF) format for 39 participants (78 recordings). The associated paper reports 40 participants, but the deposited release contains folders for only 39; the data are kept as released. The data support investigation of tACS effects on stress-related prefrontal hemodynamics.",
+  "methods_description": "fNIRS was recorded with a NIRx NIRSport2 (8 sources, 7 detectors, 20 channels, 760/850 nm, 10.17 Hz) over the prefrontal cortex using a montage referenced to the 10-20 system. Participants completed a Stroop task as stressor before and after tACS or sham stimulation, with two recordings per participant. Group assignment (tACS or sham) is not given per participant in the release.",
   "license": "CC-BY-4.0",
   "dataset_type": "raw",
   "authors": {
@@ -27,18 +27,6 @@
     },
     {
       "term": "sham stimulation"
-    },
-    {
-      "term": "Spectroscopy, Near-Infrared",
-      "subject_scheme": "MeSH"
-    },
-    {
-      "term": "Stress, Psychological",
-      "subject_scheme": "MeSH"
-    },
-    {
-      "term": "Prefrontal Cortex",
-      "subject_scheme": "MeSH"
     }
   ],
   "related_identifiers": [
@@ -80,8 +68,6 @@
   "formats": [
     ".json",
     ".md",
-    ".pdf",
-    ".png",
     ".py",
     ".sh",
     ".snirf",
@@ -90,5 +76,5 @@
     ".yml",
     ".zip"
   ],
-  "source_hash": "5a222453090a3e7ec96644a3cfadf1f83298ab042cd313916101e2c4ce378e71"
+  "source_hash": "1eac678b205d5e4019db58c83c6f36c0e14ac36613cd3b89f0c6c79bae5c1ead"
 }

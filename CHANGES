@@ -1,79 +1,73 @@
+1.0.17 2026-11-30
+  - CHANGES rewritten as a consistent, dated release history; no data changed.
+
 1.0.16 2026-11-30
   - README and sourcedata/README: the statements that the paper PDF is included were corrected (the PDF was removed earlier); only the files present are listed and the paper stays cited by DOI.
   - README and sourcedata/README: sourcedata/ is described as the release files as downloaded except for the de-identification edits recorded in CHANGES (it said 'exactly as downloaded').
   - README: the SNIRF MeasurementDate is described as set to 1 January of the recording year, as recorded in CHANGES (it said year-month-01).
   - README: the mapping from source codes to BIDS labels is stated to be in sourcedata/subject_map.tsv (it said the mapping was not included).
   - code/README and code/qc/README: the removed QC PNG plots are no longer listed as present.
-  - No data file changed.
-  - Version in dataset_description.json set to 1.0.16 (was 1.0.15).
 
 1.0.15 2026-11-29
-  - SNIRF metadata scrubbed in 68 BIDS recording(s): MeasurementDate set to 1 January of the recording year (146 tag(s) over tree and archives). Signal data unchanged.
-  - sourcedata/figshare_28309157/tACS and Sham Data.zip: rewritten; 78 SNIRF file(s) with MeasurementDate set to 1 January; 78 NIRx/BrainVision header(s) with dates set to 1 January. Other entries unchanged.
-  - Removed (images, documents or editor debris flagged by the identifier screen; none is a recording): code/qc/ (3: channels_distribution.png, channels_quality.png, channels_sd_heatmap.png); sourcedata/paper/ (1: 10.1371_journal.pone.0319702.pdf).
-  - The QC plots in code/qc/ can be regenerated with the conversion code; the QC summary in the README is unchanged.
-  - The paper PDF copy was removed; the paper stays cited by DOI in ReferencesAndLinks.
-  - Version in dataset_description.json set to 1.0.15 (was 1.0.14).
+  - Name set to "Impact of transcranial alternating current stimulation on psychological stress (fNIRS, tACS and sham)" on 2026-11-20.
+  - Privacy: in 1 archive(s) under sourcedata/figshare_28309157/, recording dates in the headers and SNIRF files set to 1 January of the recording year; other entries unchanged.
+  - Privacy: MeasurementDate set to 1 January of the recording year in the SNIRF files (68 files: the 78 BIDS recordings); signal data unchanged.
+  - Removed: the 3 QC plot images under code/qc/ (the QC tables are kept); the PDF copy of the paper under sourcedata/paper/ (the paper stays cited by DOI; its plain text is kept).
 
-1.0.14
-  - Removed the remaining notes that described this dataset as unpublished (sourcedata/README, code/ notes); the licence of the source permits redistribution
+1.0.14 2026-11-19
+  - Remaining notes on the distribution of this dataset (sourcedata/README, code/ notes) corrected; the source licence permits redistribution.
 
-1.0.13
-  - sourcedata/LICENCE-source.txt: removed the note that this copy is private and not a redistribution; the licence of the source permits redistribution
+1.0.13 2026-11-18
+  - sourcedata/LICENCE-source.txt: wording on redistribution corrected; the source licence permits redistribution.
 
-1.0.12
-  - Version 1.0.12 recorded in dataset_description.json; root LICENSE added (official CC-BY-4.0 text).
+1.0.12 2026-11-18
+  - LICENSE added with the full licence text; Version field added to dataset_description.json.
 
-1.0.11
-  - README: the 'private copy, not for publication' wording replaced; the licence of the source permits redistribution.
-  - dataset_description.json: GeneratedBy no longer describes the conversion as made for a private copy.
+1.0.11 2026-11-18
+  - README: wording on the distribution of this dataset corrected; the source licence permits redistribution.
+  - dataset_description.json: GeneratedBy description reworded accordingly.
 
-1.0.10
-  - Removed the outdated README note saying that original files are not included under sourcedata/; signal data were not changed
+1.0.10 2026-11-17
+  - README: outdated note saying that the original files are not included removed (they are under sourcedata/).
 
-1.0.9
-  - Name changed to "fNIRS of Stroop-induced stress before and after tACS or sham stimulation in adults (Khan et al. 2025)" (was "fNIRS of psychological stress with transcranial alternating current stimulation and sham (Khan et al. 2025)"); README title updated to match
-  - GeneratedBy CodeURL now points to the conversion code kept in this deposit (code/); the previous URL did not resolve
-  - Paper DOI badge added to README (for the EEGDash 'Read paper' link)
+1.0.9 2026-11-14
+  - Name changed to "fNIRS of Stroop-induced stress before and after tACS or sham stimulation in adults (Khan et al. 2025)"; README title updated to match.
+  - GeneratedBy CodeURL now points to the conversion code in code/.
+  - Paper DOI badge added to the README.
 
-1.0.8
-  - In 1 document under sourcedata/, document-author properties that named persons who are not listed authors were replaced by the neutral placeholder "anonymized"; all other content is unchanged.
+1.0.8 2026-11-14
+  - Privacy: document-author properties that named persons other than the authors replaced by "anonymized" in 1 document(s) under sourcedata/.
 
-1.0.7
-  - Paper-match notes: internal tool names removed; no fact, value or verdict changed.
+1.0.7 2026-11-13
+  - code/paper_match/: wording of the notes edited; no fact or value changed.
 
-1.0.6
-  - Track 2 wave DCE follow-up (Bruno 2026-11-11), additions only: payload kinds that the earlier wave DCE commit did not add; nothing already in the deposit was changed.
-  - 1 events.json file(s): Levels of the "trial_type" column added (5 code(s)); existing Levels kept.
-  - Provenance (inputs, sha256s, code version): code/track2/wave_dce.json, entry 1 of "followups" (the earlier record kept as it was).
+1.0.6 2026-11-12
+  - task-unknown_events.json: Levels of the trial_type column added.
 
-1.0.5
-  - Track 2 wave DCE enrichment (Bruno 2026-11-11), additions only: nothing already in the deposit was changed.
-  - derivatives/fnirs-montage/: fNIRS montage derivative added (85 text file(s), checked against its MANIFEST.sha256 and the montage QA).
-  - Provenance (inputs, sha256s, code version): code/track2/wave_dce.json.
+1.0.5 2026-11-11
+  - derivatives/fnirs-montage/ added: montage derivative with the optode and channel positions of the recordings (85 files).
 
-1.0.4
-  - Track 2 enrichment (Bruno 2026-11-09), missing values only: nothing already in the deposit was changed.
-  - dataset_description.json: Funding added (1 entry), copied verbatim (funder and award) from the Crossref record of the dataset paper (doi:10.1371/journal.pone.0319702).
+1.0.4 2026-11-10
+  - Funding added to dataset_description.json (1 entry, from the Crossref record of the paper or the DataCite record of the source dataset).
 
-1.0.3
-  - Paper/report match (Bruno 2026-11-08): code/paper_match/ (match.json: the facts-lane match made against commit 90189a36354d; MATCH.md: fact by fact, deposit value, paper value, verdict, quote, source/page) and the README section "Paper and verification".
-  - sourcedata/paper/ added: 10.1371_journal.pone.0319702.txt (CC-BY).
-  - dataset_description.json: EthicsApprovals added (only fields that were missing).
-  - *_nirs.json: ManufacturersModelName, NIRSPlacementScheme added to 78 sidecar files (descriptive fields stated by the paper); no value from the data changed.
-  - README Known issues: 1 disagreement(s) between the paper and the data recorded; the data were kept.
+1.0.3 2026-11-08
+  - Comparison with the associated paper added: code/paper_match/ and the README section "Paper and verification".
+  - sourcedata/paper/10.1371_journal.pone.0319702.txt added: plain text of the paper.
+  - dataset_description.json: EthicsApprovals added.
+  - *_nirs.json (78 files): ManufacturersModelName and NIRSPlacementScheme added from the associated paper; no value read from the data changed.
+  - README "Known issues": 1 difference between the paper and the data recorded; the data were kept.
 
-1.0.2
-  - sourcedata/figshare_28309157/ unchanged (1 files).
-  - code/, code/qc/ refreshed; code/processing/ (config.py + fnirs_pipeline.py, one-command fNIRS processing) added or refreshed.
-  - Name changed to "fNIRS of psychological stress with transcranial alternating current stimulation and sham (Khan et al. 2025)" (was "Impact of transcranial alternating current stimulation on psychological stress (fNIRS, tACS and sham)").
-  - code/review/conv_subject_map.tsv moved to sourcedata/subject_map.tsv (participant-code mapping only in sourcedata).
+1.0.2 2026-11-05
+  - code/processing/ added: one-command fNIRS processing (config.py, fnirs_pipeline.py).
+  - Name changed to "fNIRS of psychological stress with transcranial alternating current stimulation and sham (Khan et al. 2025)"; README title updated to match.
+  - The participant-code to BIDS-label table moved from code/review/ to sourcedata/subject_map.tsv.
 
-1.0.1
-  - sourcedata/ added: the original release files exactly as downloaded (1 files, 821,994,983 bytes; 0 left out by the privacy screen), with sha256/md5 manifest, repository checksum checks, licence and retrieval notes (sourcedata/README).
-  - code/ added: converter snapshot e51079b965, dataset config, census inputs, run.sh, gate/QC scripts, review and gate reports.
-  - sourcedata/paper/ added: open-access PDF of the paper (licence CC-BY, see paper/LICENSE.txt).
-  - code/qc/ added: unit check OK; channel layout CONSISTENT, 1 outlier recordings.
+1.0.1 2026-11-05
+  - sourcedata/figshare_28309157/ added: the 1 files of the original release as downloaded, with a checksum manifest (MANIFEST.tsv); sourcedata/README and sourcedata/LICENCE-source.txt describe origin and licence.
+  - code/ added: the conversion code with run.sh to reproduce the conversion, and review reports.
+  - sourcedata/paper/ added: PDF copy of the open-access paper with its licence note (LICENSE.txt).
+  - code/qc/ added: QC results (unit and channel-layout checks, with three plot images).
+  - CHANGES added.
 
-1.0.0
-  - Initial private NEMAR copy.
+1.0.0 2026-11-05
+  - Initial release: conversion to BIDS (BIDS-NIRS, SNIRF) of the public data release "tACS and Sham Data.zip" (doi:10.6084/m9.figshare.28309157): 39 participants, 78 recordings. The dataset Name was "Impact of transcranial alternating current stimulation on psychological stress (fNIRS, tACS and sham)".

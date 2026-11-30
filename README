@@ -36,8 +36,8 @@ The data contains fNIRS recordings for two groups under stimulation, i.e., tACS 
 
 ## Conversion
 
-- SNIRF files were copied object by object (signals, time, probe, stimuli and auxiliary groups unchanged). Only /nirs/metaDataTags was rewritten: SubjectID set to the BIDS label, MeasurementDate reduced to year-month-01 (or set to unknown when the tag held no date), and tags outside a technical allow-list (units, manufacturer, model, software version, measurement time of day) dropped.
-- Subject labels: plain source codes are kept; other source codes (names, initials, dates in folder names) are replaced by p###. The source-file -> BIDS mapping is kept by the depositor and not included.
+- SNIRF files were copied object by object (signals, time, probe, stimuli and auxiliary groups unchanged). Only /nirs/metaDataTags was rewritten: SubjectID set to the BIDS label, MeasurementDate reduced to year-month-01 at conversion and later set to 1 January of the recording year (see CHANGES; set to unknown when the tag held no date), and tags outside a technical allow-list (units, manufacturer, model, software version, measurement time of day) dropped.
+- Subject labels: plain source codes are kept; other source codes (names, initials, dates in folder names) are replaced by p###. The mapping from source codes to BIDS labels is included as sourcedata/subject_map.tsv (columns source_code and bids_label; the source codes are the folder or file codes of the public release).
 - No signal was filtered, resampled, cropped or rescaled. The conversion was checked by re-reading every output SNIRF and comparing samples, time vector and channel list with the source file (all equal), and by counting events independently in the source.
 - 78 of 78 converted files open with mne.io.read_raw_snirf (MNE-Python).
 
@@ -58,18 +58,18 @@ The data contains fNIRS recordings for two groups under stimulation, i.e., tACS 
 
 ## Source data, code and quality checks (version 1.0.2)
 
-- sourcedata/figshare_28309157/: the original release files exactly as downloaded (see sourcedata/README for origin, retrieval date, checksums, licence and the files left out by the privacy screen).
+- sourcedata/figshare_28309157/: the original release files as downloaded, except for the de-identification edits listed in CHANGES (recording dates in the files and archives listed there set to 1 January of the recording year) (see sourcedata/README for origin, retrieval date, checksums, licence and the files left out by the privacy screen).
 - code/: the conversion code and inputs used for this copy, run.sh to reproduce it from sourcedata/, review and gate reports.
 - code/processing/: one-command fNIRS processing (`python code/processing/fnirs_pipeline.py --config code/processing/config.py`), see code/processing/README.
 - code/qc/: unit check OK; channel layout CONSISTENT, 1 outlier recordings.
-- sourcedata/paper/10.1371_journal.pone.0319702.pdf: open-access PDF of the paper (CC-BY).
+- sourcedata/paper/10.1371_journal.pone.0319702.txt: plain text of the open-access paper (CC-BY; see sourcedata/paper/LICENSE.txt). The PDF is not included in this copy; the paper is cited by DOI.
 
 ## Paper and verification
 
 - Paper: M. N. Afzal Khan (first author) (2025). Impact of transcranial alternating current stimulation on psychological stress: A functional near-infrared spectroscopy study. PLoS ONE. https://doi.org/10.1371/journal.pone.0319702
 - Association with this dataset: confirmed (data statement: data DOI 10.6084/m9.figshare.28309157 / deposit ReferencesAndLinks doi:10.6084/m9.figshare.28309157 and doi:10.1371/journal.pone.0319702; N: 40 participants (tACS and control groups) / deposit 39 sub-* folders (78 recordings); task: Stroop colour-word task as stressor, before and after tACS or sham / deposit TaskName unknown, 2 recordings per subject; device: NIRx NIRSport2, 8 emitters, 7 detectors over PFC, 760/850 nm, 10.17 Hz / deposit NIRx Medizintechnik GmbH, NIRSport 2, 8 src, 7 det, 20 pairs, 760/850 n [...]; authors: Khan M.N.A., Badr Y., Prasad S.M., Tariq U., ... (American University of Sharjah) / deposit Authors: Khan, M. N. Afzal (figshare creator)).
 - Checked against this deposit at commit 90189a36354d (match in code/paper_match/match.json; every fact with deposit value, paper value, verdict, quote and source/page in code/paper_match/MATCH.md).
-- Copy in this deposit: sourcedata/paper/10.1371_journal.pone.0319702.pdf, sourcedata/paper/10.1371_journal.pone.0319702.txt (CC-BY; see sourcedata/paper/LICENSE.txt).
+- Copy in this deposit: sourcedata/paper/10.1371_journal.pone.0319702.txt (CC-BY; see sourcedata/paper/LICENSE.txt). The PDF is not included.
 - Agrees (5): device.make (NIRx); device.wavelengths_nm (760, 850); device.sampling_rate_hz (10.17); placement.n_sources (8); placement.n_detectors (7).
 - Filled in from the paper (3): ManufacturersModelName = NIRSport2 in *_nirs.json (78 files) (doi:10.1371/journal.pone.0319702, page 6, paragraph 21; note: written 'NIR - Sport2' in the PDF text); NIRSPlacementScheme = montage relative to the 10-20 system, with reference to Fpz, over prefrontal cortex (see README) in *_nirs.json (78 files) (doi:10.1371/journal.pone.0319702, page 6, paragraph 21; rule: descriptive); EthicsApprovals = after obtaining authorization from the Institutional Review Board (IRB) of the American University of Sharjah in dataset_description.json (doi:10.1371/journal.pone.0319702, page 4, paragraph 17).
 - Stated by the paper, not in the BIDS metadata of this deposit (documented in MATCH.md, not written into data or participant files) (2): placement.regions (prefrontal cortex); participants.population (adults).

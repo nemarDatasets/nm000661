@@ -1,3 +1,12 @@
+1.0.16 2026-11-30
+  - README and sourcedata/README: the statements that the paper PDF is included were corrected (the PDF was removed earlier); only the files present are listed and the paper stays cited by DOI.
+  - README and sourcedata/README: sourcedata/ is described as the release files as downloaded except for the de-identification edits recorded in CHANGES (it said 'exactly as downloaded').
+  - README: the SNIRF MeasurementDate is described as set to 1 January of the recording year, as recorded in CHANGES (it said year-month-01).
+  - README: the mapping from source codes to BIDS labels is stated to be in sourcedata/subject_map.tsv (it said the mapping was not included).
+  - code/README and code/qc/README: the removed QC PNG plots are no longer listed as present.
+  - No data file changed.
+  - Version in dataset_description.json set to 1.0.16 (was 1.0.15).
+
 1.0.15 2026-11-29
   - SNIRF metadata scrubbed in 68 BIDS recording(s): MeasurementDate set to 1 January of the recording year (146 tag(s) over tree and archives). Signal data unchanged.
   - sourcedata/figshare_28309157/tACS and Sham Data.zip: rewritten; 78 SNIRF file(s) with MeasurementDate set to 1 January; 78 NIRx/BrainVision header(s) with dates set to 1 January. Other entries unchanged.

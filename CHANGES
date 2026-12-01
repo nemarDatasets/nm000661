@@ -1,3 +1,11 @@
+1.0.18 2026-12-01
+  - Enrichment: Name 'Impact of transcranial alternating current stimulation on psychological stress (fNIRS, tACS and sham)' -> author title.
+  - Enrichment: SourceDatasets DOI bare.
+  - Enrichment: README citation section.
+  - Enrichment: README licence/ethics status.
+  - Enrichment: README at-a-glance.
+  - Version in dataset_description.json set to 1.0.18 (was 1.0.17).
+
 1.0.17 2026-11-30
   - CHANGES rewritten as a consistent, dated release history; no data changed.
 

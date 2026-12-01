@@ -1,5 +1,5 @@
 {
-  "Name": "Impact of transcranial alternating current stimulation on psychological stress (fNIRS, tACS and sham)",
+  "Name": "tACS and Sham Data.zip",
   "BIDSVersion": "1.10.0",
   "DatasetType": "raw",
   "License": "CC-BY-4.0",
@@ -20,7 +20,7 @@
   ],
   "SourceDatasets": [
     {
-      "DOI": "doi:10.6084/m9.figshare.28309157",
+      "DOI": "10.6084/m9.figshare.28309157",
       "URL": "https://doi.org/10.6084/m9.figshare.28309157"
     }
   ],
@@ -31,5 +31,5 @@
   "Funding": [
     "American University of Sharjah, FRG-23-C-E05"
   ],
-  "Version": "1.0.17"
+  "Version": "1.0.18"
 }

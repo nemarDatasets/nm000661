@@ -2,8 +2,8 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "tACS and Sham Data.zip",
-  "description": "This dataset contains functional near-infrared spectroscopy (fNIRS) recordings from 39 participants in a study of transcranial alternating current stimulation (tACS) versus sham stimulation. Prefrontal cortex activity was recorded with a NIRx NIRSport2 system before and after stimulation while participants performed a Stroop colour-word task as a psychological stressor. The data are a BIDS-NIRS (SNIRF) conversion of the public figshare release (\"tACS and Sham Data.zip\", DOI 10.6084/m9.figshare.28309157). Note: the release contains folders for 39 participants, whereas the associated paper reports 40. The group (tACS or sham) of each participant is not given in the release, and the task label is not specified in the files. The credited dataset author is the figshare creator (Khan, M. N. Afzal); the associated paper (doi:10.1371/journal.pone.0319702) has additional authors (including Badr Y., Prasad S.M. and Tariq U.) who are not listed as creators of the figshare deposit. The licence is recorded as CC-BY-4.0 from the source record, but has not been separately confirmed for this NEMAR deposit.",
-  "methods_description": "Recordings used a NIRx NIRSport2 system with 8 sources and 7 detectors over the prefrontal cortex (20 channels), at wavelengths of 760 and 850 nm and a sampling rate of about 10.17 Hz. Each participant had two recordings, before and after tACS or sham stimulation, with a Stroop task as the stressor. SNIRF files were converted to BIDS without filtering or resampling.",
+  "description": "This dataset contains functional near-infrared spectroscopy (fNIRS) recordings from the prefrontal cortex of 39 participant folders (the associated paper reports 40 participants) who received either transcranial alternating current stimulation (tACS) or sham stimulation. Each participant has two recordings, made before and after stimulation, with a Stroop colour-word task used as a psychological stressor. The data were acquired with a NIRx NIRSport2 system and are provided in BIDS-NIRS format (SNIRF) as a signal-identical conversion of the original figshare release (Khan, M. N. Afzal). The associated paper lists additional authors (Badr Y., Prasad S.M., Tariq U. and others) who are not in the figshare creator record.",
+  "methods_description": "fNIRS was recorded with a NIRx NIRSport2 system (8 sources, 7 detectors, 20 channels, 760/850 nm, about 10.17 Hz) over the prefrontal cortex. Participants performed a Stroop colour-word stressor task before and after tACS or sham stimulation. Raw continuous-wave intensity data were converted to SNIRF without filtering or resampling.",
   "license": "CC-BY-4.0",
   "dataset_type": "raw",
   "authors": {
@@ -17,16 +17,18 @@
       "term": "transcranial alternating current stimulation"
     },
     {
+      "term": "sham stimulation"
+    },
+    {
       "term": "psychological stress"
     },
     {
+      "term": "Prefrontal Cortex",
+      "subject_scheme": "MeSH",
+      "value_uri": "http://id.nlm.nih.gov/mesh/D017397"
+    },
+    {
       "term": "Stroop task"
-    },
-    {
-      "term": "prefrontal cortex"
-    },
-    {
-      "term": "sham stimulation"
     }
   ],
   "related_identifiers": [
@@ -76,5 +78,5 @@
     ".yml",
     ".zip"
   ],
-  "source_hash": "dee5350cefa15fc5af630d97d88d38a1357f5ce8fed44e22f5a7bad29023444a"
+  "source_hash": "fd67a4deea84c995b0aa8526cf3c4264d4f8a8ee514058e93c9f5ae0213e7e66"
 }

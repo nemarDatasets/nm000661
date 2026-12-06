@@ -1,3 +1,6 @@
+1.0.19 2026-12-06
+  - events.json: column descriptions and Levels for event codes, taken from the upstream record/paper listed in code/events_code_table.json (enrich_events).
+
 1.0.18 2026-12-01
   - Enrichment: Name 'Impact of transcranial alternating current stimulation on psychological stress (fNIRS, tACS and sham)' -> author title.
   - Enrichment: SourceDatasets DOI bare.

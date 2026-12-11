@@ -1,4 +1,4 @@
-# tACS and Sham Data.zip
+# Prefrontal fNIRS Recordings During Stroop Stress Before and After tACS or Sham Stimulation
 
 [![Paper DOI](https://img.shields.io/badge/Paper%20DOI-10.1371%2Fjournal.pone.0319702-blue)](https://doi.org/10.1371/journal.pone.0319702)
 
@@ -11,13 +11,14 @@ The data contains fNIRS recordings for two groups under stimulation, i.e., tACS 
 
 ## Citation and contact
 
-Khan, M. N. Afzal. "tACS and Sham Data.zip". https://doi.org/10.6084/m9.figshare.28309157. This deposit is a signal-identical BIDS conversion of that release.
+Upstream source release: Khan, M. N. Afzal (2025). "tACS and Sham Data.zip" (Version 1). Figshare. https://doi.org/10.6084/m9.figshare.28309157.v1. This deposit is a BIDS-NIRS (SNIRF 1.1) conversion of the raw continuous-wave fNIRS recordings from that release, preserving the original sample values, sampling rates, channel lists, and event markers.
 
 ## Source
 
 - Repository: figshare (figshare:28309157)
-- Dataset DOI: https://doi.org/10.6084/m9.figshare.28309157
-- URL: https://doi.org/10.6084/m9.figshare.28309157
+- Upstream record title (repository metadata): tACS and Sham Data.zip
+- Dataset DOI: https://doi.org/10.6084/m9.figshare.28309157.v1 (Version 1)
+- URL: https://doi.org/10.6084/m9.figshare.28309157.v1
 - Creators (repository metadata): Khan, M. N. Afzal
 - Publication year: 2025
 - Licence stated by the source: CC-BY-4.0 (https://creativecommons.org/licenses/by/4.0/legalcode)
@@ -26,13 +27,13 @@ Khan, M. N. Afzal. "tACS and Sham Data.zip". https://doi.org/10.6084/m9.figshare
 
 ## Licence and ethics status (2026-12-01)
 
-- Licence recorded for this deposit: CC-BY-4.0. Where the source record states no licence, reuse only under the source record's terms until the authors confirm a licence (not yet confirmed for this deposit).
-- Ethics approvals recorded in dataset_description.json: after obtaining authorization from the Institutional Review Board (IRB) of the American University of Sharjah.
+- Licence recorded for this deposit: CC-BY-4.0 (matching the Creative Commons Attribution 4.0 International licence of the pinned upstream release).
+- Ethics approvals recorded in dataset_description.json: The study was conducted in accordance with the latest Helsinki Declaration, after obtaining authorization from the Institutional Review Board (IRB) of the American University of Sharjah [52].
 
 
 ## At a glance
 
-- 39 participant(s); 78 SNIRF recording(s); task(s): unknown; device (sidecar): NIRx Medizintechnik GmbH NIRSport2; sampling 10.1725 Hz (conversion is signal-identical; details in Conversion below).
+- 39 participant(s); 78 SNIRF recording(s); task(s): unknown; device (sidecar): NIRx Medizintechnik GmbH NIRSport2; sampling 10.1725 Hz (raw continuous-wave intensity preserved in SNIRF 1.1; details in Conversion below).
 
 ## Contents of this copy
 
@@ -53,7 +54,7 @@ Khan, M. N. Afzal. "tACS and Sham Data.zip". https://doi.org/10.6084/m9.figshare
 ## Conversion
 
 - SNIRF files were copied object by object (signals, time, probe, stimuli and auxiliary groups unchanged). Only /nirs/metaDataTags was rewritten: SubjectID set to the BIDS label, MeasurementDate reduced to year-month-01 at conversion and later set to 1 January of the recording year (see CHANGES; set to unknown when the tag held no date), and tags outside a technical allow-list (units, manufacturer, model, software version, measurement time of day) dropped.
-- Subject labels: plain source codes are kept; other source codes (names, initials, dates in folder names) are replaced by p###. The mapping from source codes to BIDS labels is included as sourcedata/subject_map.tsv (columns source_code and bids_label; the source codes are the folder or file codes of the public release).
+- Subject labels: plain source codes are kept; other source codes (names, initials, dates in folder names) are replaced by p###. The source-code to BIDS-label mapping (`subject_map.tsv`) and the redundant upstream archive (`tACS and Sham Data.zip`) are omitted from this BIDS repository; the upstream release remains available at https://doi.org/10.6084/m9.figshare.28309157.v1.
 - No signal was filtered, resampled, cropped or rescaled. The conversion was checked by re-reading every output SNIRF and comparing samples, time vector and channel list with the source file (all equal), and by counting events independently in the source.
 - 78 of 78 converted files open with mne.io.read_raw_snirf (MNE-Python).
 
@@ -74,7 +75,8 @@ Khan, M. N. Afzal. "tACS and Sham Data.zip". https://doi.org/10.6084/m9.figshare
 
 ## Source data, code and quality checks (version 1.0.2)
 
-- sourcedata/figshare_28309157/: the original release files as downloaded, except for the de-identification edits listed in CHANGES (recording dates in the files and archives listed there set to 1 January of the recording year) (see sourcedata/README for origin, retrieval date, checksums, licence and the files left out by the privacy screen).
+- sourcedata/figshare_28309157/: upstream release manifest (`MANIFEST.tsv`) and screening log (`EXCLUDED.tsv`); the redundant upstream archive `tACS and Sham Data.zip` and `subject_map.tsv` are omitted (available at https://doi.org/10.6084/m9.figshare.28309157.v1; see `sourcedata/README`).
+- derivatives/neuralreport/: 4-file NeuralReport quality-control summary (`dataset_description.json`, `README.md`, `summary.json`, `report.html`).
 - code/: the conversion code and inputs used for this copy, run.sh to reproduce it from sourcedata/, review and gate reports.
 - code/processing/: one-command fNIRS processing (`python code/processing/fnirs_pipeline.py --config code/processing/config.py`), see code/processing/README.
 - code/qc/: unit check OK; channel layout CONSISTENT, 1 outlier recordings.
@@ -87,10 +89,10 @@ Khan, M. N. Afzal. "tACS and Sham Data.zip". https://doi.org/10.6084/m9.figshare
 - Checked against this deposit at commit 90189a36354d (match in code/paper_match/match.json; every fact with deposit value, paper value, verdict, quote and source/page in code/paper_match/MATCH.md).
 - Copy in this deposit: sourcedata/paper/10.1371_journal.pone.0319702.txt (CC-BY; see sourcedata/paper/LICENSE.txt). The PDF is not included.
 - Agrees (5): device.make (NIRx); device.wavelengths_nm (760, 850); device.sampling_rate_hz (10.17); placement.n_sources (8); placement.n_detectors (7).
-- Filled in from the paper (3): ManufacturersModelName = NIRSport2 in *_nirs.json (78 files) (doi:10.1371/journal.pone.0319702, page 6, paragraph 21; note: written 'NIR - Sport2' in the PDF text); NIRSPlacementScheme = montage relative to the 10-20 system, with reference to Fpz, over prefrontal cortex (see README) in *_nirs.json (78 files) (doi:10.1371/journal.pone.0319702, page 6, paragraph 21; rule: descriptive); EthicsApprovals = after obtaining authorization from the Institutional Review Board (IRB) of the American University of Sharjah in dataset_description.json (doi:10.1371/journal.pone.0319702, page 4, paragraph 17).
+- Filled in from the paper (3): ManufacturersModelName = NIRSport2 in *_nirs.json (78 files) (doi:10.1371/journal.pone.0319702, page 6, paragraph 21; note: written 'NIR - Sport2' in the PDF text); NIRSPlacementScheme = montage relative to the 10-20 system, with reference to Fpz, over prefrontal cortex (see README) in *_nirs.json (78 files) (doi:10.1371/journal.pone.0319702, page 6, paragraph 21; rule: descriptive); EthicsApprovals = "The study was conducted in accordance with the latest Helsinki Declaration, after obtaining authorization from the Institutional Review Board (IRB) of the American University of Sharjah [52]." in dataset_description.json (doi:10.1371/journal.pone.0319702, page 4, paragraph 17).
 - Stated by the paper, not in the BIDS metadata of this deposit (documented in MATCH.md, not written into data or participant files) (2): placement.regions (prefrontal cortex); participants.population (adults).
 - Disagrees (1): participants.n: deposit 39, paper 40. The data were kept; see Known issues.
-- Ethics (paper): "after obtaining authorization from the Institutional Review Board (IRB) of the American University of Sharjah" (doi:10.1371/journal.pone.0319702, page 4, paragraph 17); consent: "A consent form was signed before the experiment commenced.".
+- Ethics (paper): "The study was conducted in accordance with the latest Helsinki Declaration, after obtaining authorization from the Institutional Review Board (IRB) of the American University of Sharjah [52]." (doi:10.1371/journal.pone.0319702, Section 2.1); consent: "A consent form was signed before the experiment commenced.".
 
 ## Known issues
 

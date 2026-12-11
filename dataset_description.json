@@ -1,5 +1,5 @@
 {
-  "Name": "tACS and Sham Data.zip",
+  "Name": "Prefrontal fNIRS Recordings During Stroop Stress Before and After tACS or Sham Stimulation",
   "BIDSVersion": "1.10.0",
   "DatasetType": "raw",
   "License": "CC-BY-4.0",
@@ -7,7 +7,7 @@
     "Khan, M. N. Afzal"
   ],
   "ReferencesAndLinks": [
-    "https://doi.org/10.6084/m9.figshare.28309157",
+    "https://doi.org/10.6084/m9.figshare.28309157.v1",
     "https://doi.org/10.1371/journal.pone.0319702"
   ],
   "GeneratedBy": [
@@ -20,16 +20,17 @@
   ],
   "SourceDatasets": [
     {
-      "DOI": "10.6084/m9.figshare.28309157",
-      "URL": "https://doi.org/10.6084/m9.figshare.28309157"
+      "DOI": "10.6084/m9.figshare.28309157.v1",
+      "URL": "https://doi.org/10.6084/m9.figshare.28309157.v1",
+      "Version": "1"
     }
   ],
   "HowToAcknowledge": "Please cite the original data release and the associated paper (doi:10.1371/journal.pone.0319702).",
   "EthicsApprovals": [
-    "after obtaining authorization from the Institutional Review Board (IRB) of the American University of Sharjah"
+    "The study was conducted in accordance with the latest Helsinki Declaration, after obtaining authorization from the Institutional Review Board (IRB) of the American University of Sharjah [52]."
   ],
   "Funding": [
     "American University of Sharjah, FRG-23-C-E05"
   ],
-  "Version": "1.0.19"
+  "Version": "1.0.20"
 }

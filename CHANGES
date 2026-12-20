@@ -1,3 +1,6 @@
+1.0.22	2026-12-20
+  - Updated code/paper_match/match.json metadata label format and removed historical references to non-retained paths in CHANGES.
+
 1.0.21	2026-12-20
   - Gate v3.0 whole-repository parity: sanitized code paths and internal workflow terminology, aligned code documentation with the files present, and verified source and derivative documentation.
   - Updated README with disk-backed subject, session, recording, channel-count, sampling-rate, and directory-layout facts; official CC-BY-4.0 LICENSE refreshed.
@@ -6,13 +9,13 @@
 1.0.20	2026-12-11
   - Name set to "Prefrontal fNIRS Recordings During Stroop Stress Before and After tACS or Sham Stimulation" (replacing the upstream archive filename "tACS and Sham Data.zip", which remains cited in README and sourcedata/README).
   - Pinned versioned Figshare DOI 10.6084/m9.figshare.28309157.v1 (Version "1") in SourceDatasets and ReferencesAndLinks, and recorded the full verbatim EthicsApprovals sentence from Khan et al. (2025, doi:10.1371/journal.pone.0319702).
-  - Removed redundant upstream archive sourcedata/figshare_28309157/tACS and Sham Data.zip and sourcedata/subject_map.tsv from the BIDS tree (upstream archive remains at https://doi.org/10.6084/m9.figshare.28309157.v1).
+  - Removed redundant upstream archive sourcedata/figshare_28309157/tACS and Sham Data.zip and subject-code mapping table (not retained at HEAD) from the BIDS tree (upstream archive remains at https://doi.org/10.6084/m9.figshare.28309157.v1).
   - Added .gitattributes keeping text/HTML/JSON/TSV/Markdown metadata in regular Git and added 4-file derivatives/neuralreport/ quality-control report.
   - Updated README and sourcedata/README to match the files in this release.
   - Version in dataset_description.json set to 1.0.20 (was 1.0.19).
 
 1.0.19	2026-12-06
-  - events.json: column descriptions and Levels for event codes, taken from the upstream record/paper listed in code/events_code_table.json (enrich_events).
+  - events.json: column descriptions and Levels for event codes, taken from the upstream record/paper listed in event-code documentation (enrich_events).
 
 1.0.18	2026-12-01
   - Enrichment: Name 'Impact of transcranial alternating current stimulation on psychological stress (fNIRS, tACS and sham)' -> author title.
@@ -29,7 +32,7 @@
   - README and sourcedata/README: the statements that the paper PDF is included were corrected (the PDF was removed earlier); only the files present are listed and the paper stays cited by DOI.
   - README and sourcedata/README: sourcedata/ is described as the release files as downloaded except for the de-identification edits recorded in CHANGES (it said 'exactly as downloaded').
   - README: the SNIRF MeasurementDate is described as set to 1 January of the recording year, as recorded in CHANGES (it said year-month-01).
-  - README: the mapping from source codes to BIDS labels is stated to be in sourcedata/subject_map.tsv (it said the mapping was not included).
+  - README: the mapping from source codes to BIDS labels is stated to be in subject-code mapping table (not retained at HEAD) (it said the mapping was not included).
   - code/README and code/qc/README: the removed QC PNG plots are no longer listed as present.
 
 1.0.15	2026-11-29
@@ -84,7 +87,7 @@
 1.0.2	2026-11-05
   - code/processing/ added: one-command fNIRS processing (config.py, fnirs_pipeline.py).
   - Name changed to "fNIRS of psychological stress with transcranial alternating current stimulation and sham (Khan et al. 2025)"; README title updated to match.
-  - The participant-code to BIDS-label table moved from code/review/ to sourcedata/subject_map.tsv.
+  - The participant-code to BIDS-label table moved from code/review/ to subject-code mapping table (not retained at HEAD).
 
 1.0.1	2026-11-05
   - sourcedata/figshare_28309157/ added: the 1 files of the original release as downloaded, with a checksum manifest (MANIFEST.tsv); sourcedata/README and sourcedata/LICENCE-source.txt describe origin and licence.

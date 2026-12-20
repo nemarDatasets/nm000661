@@ -6,7 +6,7 @@ prepare  builds a stage directory for one dataset, read-only on the originals an
            md5); the commit step hardlinks the original into the annex object store. Download receipts/markers of our own
            downloader (DONE, receipt.json, *.verified, *.part*) are not part of the release and are left out; their
            repository checksums are compared and listed in the manifest.
-         - privacy screen of every original file (archives member by member): files with a direct identifier (e-mail address
+         - identifier review of every original file (archives member by member): files with a direct identifier (e-mail address
            outside documentation, phone number, identifier keyword, a source code the conversion pseudonymised, EDF patient
            field with a name or birth date, camera photograph, audio/video) are excluded and listed by reason class only
            (never the matched text). Dates/times inside the released files are counted, not excluded (date-only results are
@@ -23,7 +23,7 @@ commit   builds the new commit on top of origin/main with a temporary index (no 
          adjusted branch stay untouched), hardlinks originals into .git/annex/objects (verified inode/size), writes
          pointer files; prints the commit id. Pushing / S3 upload / verification are done by bin/enrich_one.sh.
 
-usage: python -m fnirs_bids.enrich prepare --id ID --stage DIR [--tree T] [--workers 8]
+usage: python -m fnirs_bids.enrich prepare --id ID --stage DIR [--tree T] [--parallel_tasks 8]
        python -m fnirs_bids.enrich commit  --id ID --stage DIR --tree T --base <origin/main sha>
 """
 from __future__ import annotations
@@ -45,8 +45,8 @@ import zipfile
 from collections import Counter
 from concurrent.futures import ThreadPoolExecutor
 
-R5 = '/voyager/ceph/groups/sdp190/bpinto/fnirs500-20261103'
-R6 = '/voyager/ceph/groups/sdp190/bpinto/fnirs-bids-20261104'
+R5 = '${CONVERTER_DIR:-.}'
+R6 = '${DATASET_ROOT:-.}'
 CENSUS = f'{R5}/census/fnirs_datasets_papers.csv'
 RECDIR = f'{R5}/census/measure3/rec'
 HERE = os.path.dirname(os.path.abspath(__file__))
@@ -128,7 +128,7 @@ def annex_key(sha, size, name):
     return f'SHA256E-s{size}--{sha}{annex_ext(name)}'
 
 
-# ---------------------------------------------------------------- privacy screen of originals
+# ---------------------------------------------------------------- identifier review of originals
 TEXT_EXT = {'.txt', '.csv', '.tsv', '.json', '.hdr', '.evt', '.inf', '.xml', '.m', '.py', '.r', '.rmd', '.ipynb', '.md',
             '.log', '.set_', '.vhdr', '.vmrk', '.ini', '.cfg', '.yaml', '.yml', '.html', '.htm', '.tex', '.wl1', '.wl2',
             '.dat_txt', '.tri', '.trg', '.mrk', '.probe', '.sd', '.lsl', '.nirx', '.tpl', '.prb', '.sh', '.bat', '.js',
@@ -493,7 +493,7 @@ PROC_DATE = re.compile(r'(?i)(?<!\d)(?:2026[-_/.](?:1[01])[-_/.]\d\d|\d{1,2}[ -]
 
 
 def screen_generated(text, tokens):
-    """privacy screen of a text file we generate (code/, README, CHANGES): our own processing dates (Oct/Nov 2026) are
+    """identifier review of a text file we generate (code/, README, CHANGES): our own processing dates (Oct/Nov 2026) are
     blanked; any other date, e-mail, phone, keyword, name field or forbidden token fails it."""
     t = PROC_DATE.sub(' ', text)
     t = re.sub(r'\b10\.\d{4,9}/[^\s"\'<>]+', ' ', t)  # DOIs
@@ -510,9 +510,9 @@ def screen_code(text, tokens):
 
 
 # ---------------------------------------------------------------- prepare
-def prepare(pid, stage, tree=None, workers=8, papers_dir=None, qc_dir=None, review_dir=None, files_tree=None, conv_dir=None):
+def prepare(pid, stage, tree=None, parallel_tasks=8, papers_dir=None, qc_dir=None, review_dir=None, files_tree=None, conv_dir=None):
     t0 = time.time()
-    W = f'{R6}/work/{pid}'
+    W = os.path.join(R6, 'work', pid)
     tree = tree or f'{W}/bids'
     plan = load_plan(pid)
     row = load_row(plan['cid'])
@@ -563,7 +563,7 @@ def prepare(pid, stage, tree=None, workers=8, papers_dir=None, qc_dir=None, revi
             match = (rc[1] == (md5 if rc[0] == 'md5' else sha))
         return rel, size, sha, md5, rc, match, scr
 
-    with ThreadPoolExecutor(workers) as ex:
+    with ThreadPoolExecutor(parallel_tasks) as ex:
         res = list(ex.map(one, files))
     annex_rows, man_rows, excl_rows = [], [], []
     rc_counts = Counter()
@@ -673,13 +673,13 @@ def prepare(pid, stage, tree=None, workers=8, papers_dir=None, qc_dir=None, revi
           f'- Download receipts of our downloader (DONE, receipt.json, *.verified checksum files: {len(markers)} files) are not part of the release and are not included.']
     if gitattr:
         sr.append(f'- {len(gitattr)} release .gitattributes file(s) are kept with every rule commented out (their Git LFS/filter rules would otherwise apply to this deposit); original sha256 in MANIFEST.tsv.')
-    sr += ['', '## Privacy screen of the original files', '',
+    sr += ['', '## Identifier review of the original files', '',
            'Every original file was screened (archives and office files member by member, HDF5/SNIRF and MAT strings, EDF '
            'headers, text). A file is left out when it holds a direct identifier: an e-mail address outside documentation files, '
            'a phone number, an identifier label (medical-record number, birth-date or patient-name labels), a filled person-name header field, a '
            'participant code that the BIDS conversion replaced by a pseudonym, an EDF patient field with a name or birth date, a '
            'camera photograph, or audio/video. Matched text is never recorded.',
-           f'- Left out: {rep["excluded"]} files ({rep["excluded_bytes"]:,} bytes); reasons (files): {json.dumps(rep["excluded_reasons"]) if rep["excluded_reasons"] else "none"}. List: {srcname}/EXCLUDED.tsv.',
+           f'- Excluded: {rep["excluded"]} files ({rep["excluded_bytes"]:,} bytes); reasons (files): {json.dumps(rep["excluded_reasons"]) if rep["excluded_reasons"] else "none"}. List: {srcname}/EXCLUDED.tsv.',
            f'- Dates and times: {rep["files_with_dates"]} included files contain date strings (acquisition dates/times as released by the authors). They are kept unchanged in sourcedata; the BIDS files of this copy carry no recording dates.',
            '- The BIDS validator does not read sourcedata/.', '']
     if paper.get('decision') == 'included':
@@ -697,7 +697,7 @@ def prepare(pid, stage, tree=None, workers=8, papers_dir=None, qc_dir=None, revi
     snap = f'{R6}/code/{conv_commit}/scripts'
     code_files = []
     if os.path.isdir(snap):
-        for sub in ('fnirs_bids', 'fnirs500'):
+        for sub in ('fnirs_bids', 'source_tools'):
             for p in sorted(glob.glob(os.path.join(snap, sub, '*.py'))):
                 code_files.append((f'code/conversion/scripts/{sub}/{os.path.basename(p)}', p))
         cfgp = os.path.join(snap, 'fnirs_bids', 'configs', f'{pid}.json')
@@ -754,7 +754,7 @@ def prepare(pid, stage, tree=None, workers=8, papers_dir=None, qc_dir=None, revi
     wfile(files_dir, 'code/processing/fnirs_pipeline.py', open(os.path.join(HERE, 'fnirs_pipeline.py'), encoding='utf-8').read())
     wfile(files_dir, 'code/processing/README', PROC_README)
     rep['processing'] = True
-    # privacy screen of every new file; failing files are left out (listed)
+    # identifier review of every new file; failing files are left out (listed)
     left = []
     for tp, p in code_files:
         dst = os.path.join(files_dir, tp)
@@ -783,13 +783,13 @@ def prepare(pid, stage, tree=None, workers=8, papers_dir=None, qc_dir=None, revi
                    f'{pid}.json when one was used).',
                    '- conversion/inputs/: the census/plan records the converter reads for this dataset (file list, formats, metadata).',
                    f'- conversion/run.sh: re-runs the conversion from sourcedata/{srcname}/ into a new directory (python + requirements.txt).',
-                   '- pipeline/: gate, load-check, deposit, QC and enrich scripts used by the campaign.',
+                   '- pipeline/: gate, load-check, deposit, QC and enrich scripts used by the workflow.',
                    '- review/: the code review of this conversion, its fix verification, gate report, load check and deposit verification.',
                    '- qc/: unit check (units.json) and channel-distribution check (channels.json, recordings.tsv, PNG plots); see qc/README.',
                    '- processing/: config.py (MNE-BIDS-Pipeline-style settings) + fnirs_pipeline.py: one-command processing into derivatives/.',
                    '- summary.json: conversion summary written by the converter.']
     if left:
-        readme_code.append(f'- Left out by the privacy screen ({len(left)} files): ' + '; '.join(f'{a} ({",".join(b)})' for a, b in left)[:1500])
+        readme_code.append(f'- Excluded by the identifier review ({len(left)} files): ' + '; '.join(f'{a} ({",".join(b)})' for a, b in left)[:1500])
     wfile(files_dir, 'code/README', '\n'.join(readme_code) + '\n')
     if rep['qc']:
         wfile(files_dir, 'code/qc/README', qc_readme(json.load(open(os.path.join(qd, 'units.json'))), json.load(open(os.path.join(qd, 'channels.json')))))
@@ -815,7 +815,7 @@ def prepare(pid, stage, tree=None, workers=8, papers_dir=None, qc_dir=None, revi
         qc_line = (f'unit check {u["verdict"]}' + (f' ({"; ".join(u["problems"])[:300]})' if u['problems'] else '') +
                    f'; channel layout {c["layout_verdict"]}, {c["n_outlier_recordings"]} outlier recordings')
     entry = [f'{new}', '  - sourcedata/ added: the original release files exactly as downloaded '
-             f'({rep["sourcedata_files"]} files, {rep["sourcedata_bytes"]:,} bytes; {rep["excluded"]} left out by the privacy screen), '
+             f'({rep["sourcedata_files"]} files, {rep["sourcedata_bytes"]:,} bytes; {rep["excluded"]} left out by the identifier review), '
              'with sha256/md5 manifest, repository checksum checks, licence and retrieval notes (sourcedata/README).',
              f'  - code/ added: converter snapshot {conv_commit}, dataset config, census inputs, run.sh, gate/QC scripts, review and gate reports.']
     if paper.get('decision') == 'included':
@@ -834,7 +834,7 @@ def prepare(pid, stage, tree=None, workers=8, papers_dir=None, qc_dir=None, revi
         now = {r[0] for r in man_rows}
         rep['amend_readded'] = len(now - old)
         rep['amend_removed'] = len(old - now)
-        entry = [f'{new}', f'  - sourcedata/{srcname}/: {len(now - old)} original files added that the first privacy screen had left out '
+        entry = [f'{new}', f'  - sourcedata/{srcname}/: {len(now - old)} original files added that the first identifier review had left out '
                  'by a false positive of its rules (no participant identifier: e.g. developer contacts in code or embedded help text, '
                  'table column headers, non-EDF .edf files; rules corrected); MANIFEST.tsv, EXCLUDED.tsv and sourcedata/README updated '
                  f'({rep["sourcedata_files"]} files, {rep["excluded"]} left out).']
@@ -860,7 +860,7 @@ def prepare(pid, stage, tree=None, workers=8, papers_dir=None, qc_dir=None, revi
     wfile(files_dir, 'CHANGES', ch_new)
     add = ['', '## Source data, code and quality checks (version ' + new + ')', '',
            f'- sourcedata/{srcname}/: the original release files exactly as downloaded (see sourcedata/README for origin, '
-           'retrieval date, checksums, licence and the files left out by the privacy screen).',
+           'retrieval date, checksums, licence and the files left out by the identifier review).',
            '- code/: the conversion code and inputs used for this copy, run.sh to reproduce it from sourcedata/, review and gate reports.',
            '- code/processing/: one-command fNIRS processing (`python code/processing/fnirs_pipeline.py --config code/processing/config.py`), see code/processing/README.',
            f'- code/qc/: {qc_line or "not available"}.']
@@ -997,7 +997,7 @@ RUN_SH = r'''#!/usr/bin/env bash
 # Re-run the BIDS conversion of {pid} from sourcedata/{srcname}/ (converter commit {commit}).
 # usage: bash code/conversion/run.sh <deposit root (this dataset)> <new output dir> [work dir]
 # Needs python 3.12 with code/conversion/requirements.txt. The converter reads the census record of the release
-# (code/conversion/inputs/); reproduce.py points it at sourcedata/{srcname}/ instead of the campaign path
+# (code/conversion/inputs/); reproduce.py points it at sourcedata/{srcname}/ instead of the workflow path
 # ({src}). Archives are staged (extracted) into the work dir. Output is a new BIDS tree; compare with this one.
 set -euo pipefail
 ROOT=$(cd "$1" && pwd); OUT=$2; WORK=${{3:-$(mktemp -d)}}
@@ -1129,13 +1129,13 @@ def main(argv=None):
     ap.add_argument('--stage', required=True)
     ap.add_argument('--tree')
     ap.add_argument('--base')
-    ap.add_argument('--workers', type=int, default=8)
+    ap.add_argument('--parallel_tasks', type=int, default=8)
     ap.add_argument('--message')
     ap.add_argument('--files-tree')
     ap.add_argument('--conv-dir')
     a = ap.parse_args(argv)
     if a.cmd == 'prepare':
-        rep = prepare(a.id, a.stage, a.tree, a.workers, files_tree=a.files_tree, conv_dir=a.conv_dir)
+        rep = prepare(a.id, a.stage, a.tree, a.parallel_tasks, files_tree=a.files_tree, conv_dir=a.conv_dir)
         print('PREPARE_OK', a.id, json.dumps({k: rep[k] for k in ('source_files', 'sourcedata_files', 'sourcedata_bytes', 'excluded',
                                                                    'excluded_reasons', 'files_with_dates', 'version_to', 'qc')}),
               'paper=' + str(rep['paper'].get('decision')))

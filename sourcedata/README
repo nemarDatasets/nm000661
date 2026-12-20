@@ -1,12 +1,12 @@
 # sourcedata of this NEMAR deposit
 
-## figshare_28309157/: upstream release manifest and screening log (source archive omitted)
+## figshare_28309157/: upstream release manifest and excluded-file record
 
 - Source: figshare figshare:28309157, DOI https://doi.org/10.6084/m9.figshare.28309157.v1 (Version 1), URL https://doi.org/10.6084/m9.figshare.28309157.v1
 - Title (repository metadata): tACS and Sham Data.zip
 - Retrieved: 2026-11-03T21:50:22Z from the Figshare API with MD5 repository checksum verification.
 - Licence stated by the source: CC-BY-4.0 (https://creativecommons.org/licenses/by/4.0/legalcode); see LICENCE-source.txt.
-- Retained in this BIDS repository: `figshare_28309157/MANIFEST.tsv` (upstream file inventory and checksums at retrieval) and `figshare_28309157/EXCLUDED.tsv`.
+- Retained in this BIDS repository: `figshare_28309157/MANIFEST.tsv` (upstream file inventory and checksums at retrieval) and `figshare_28309157/EXCLUDED.tsv` (files not retained here and their reasons).
 - Omitted from this BIDS repository: the redundant upstream archive (`tACS and Sham Data.zip`, including duplicate Homer `.nirs` and native NIRx files) and `sourcedata/subject_map.tsv`. The original upstream archive remains available at https://doi.org/10.6084/m9.figshare.28309157.v1.
 
 ## paper/

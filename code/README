@@ -1,11 +1,16 @@
-# code/ of this NEMAR deposit
+# Code for the BIDS-NIRS conversion
 
-- conversion/scripts/: the fnirs_bids converter exactly as it was at commit e51079b965 (the commit that wrote this tree; GeneratedBy in dataset_description.json), with this dataset's config (conversion/scripts/fnirs_bids/configs/figshare_28309157.json when one was used).
-- conversion/inputs/: the census/plan records the converter reads for this dataset (file list, formats, metadata).
-- conversion/run.sh: re-runs the conversion from sourcedata/figshare_28309157/ into a new directory (python + requirements.txt).
-- pipeline/: gate, load-check, deposit, QC and enrich scripts used by the campaign.
-- review/: the code review of this conversion, its fix verification, gate report, load check and deposit verification.
-- qc/: unit check (units.json) and channel-distribution check (channels.json, recordings.tsv); see qc/README. The PNG plots are not included; they can be regenerated with the conversion code.
-- processing/: config.py (MNE-BIDS-Pipeline-style settings) + fnirs_pipeline.py: one-command processing into derivatives/.
-- summary.json: conversion summary written by the converter.
-- Left out by the privacy screen (3 files): code/review/partial__figshare_28309157.md (date); code/conversion/inputs/census_measure.json (date); code/conversion/inputs/census_row.json (date)
+This directory contains reproducible conversion, processing, quality-control, and paper-matching materials for **Prefrontal fNIRS Recordings During Stroop Stress Before and After tACS or Sham Stimulation**. Paths in scripts are configurable and use `<PATH_TO_DATA>` or `<CONVERTER_DIR>` placeholders where an external input is required.
+
+- `conversion/`: conversion entry point, requirements, inputs, and source-data helper scripts.
+- `conversion/scripts/fnirs_bids/`: BIDS-NIRS conversion implementation and the Figshare configuration.
+- `conversion/scripts/source_tools/`: source inventory and literature helper scripts.
+- `pipeline/`: reproducible conversion, enrichment, quality-control, and loading utilities.
+- `processing/`: `config.py`, `fnirs_pipeline.py`, and processing documentation.
+- `qc/`: `channels.json`, `recordings.tsv`, and `units.json` quality-control tables.
+- `paper_match/`: paper-to-deposit comparison notes and structured match data.
+- `review/`: conversion and verification reports included in this repository.
+- `track2/`: dataset-level audit records included in this repository.
+- `summary.json`: conversion summary.
+
+The conversion targets the SNIRF recordings under `sub-*/nirs/` and writes BIDS metadata consistent with the root `dataset_description.json` (`License`: `CC-BY-4.0`).

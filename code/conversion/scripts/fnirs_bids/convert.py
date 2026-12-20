@@ -1,13 +1,13 @@
 """Convert one census fNIRS dataset to BIDS-NIRS (BIDS 1.10).
 
-Usage (inside a Voyager Job):
+Usage (inside a conversion run):
   python -m fnirs_bids.convert --id <plan id> --out <bids dir> --work <work dir> [--config configs/<id>.json]
          [--commit <sha>] [--limit N]
 
 Inputs: R6/plan/plan.tsv row, census row (fnirs_datasets_papers.csv) and the census measure record listing every
 recording (virtual path, format, fingerprint). The download tree is read-only; archive members are staged in --work.
 Outputs: the BIDS tree; <work>/conversion_report.json (per-recording round-trip, events and channel checks);
-<work>/forbidden_tokens.txt (pseudonymised source codes for the privacy screen, mode 600, never deposited).
+<work>/forbidden_tokens.txt (pseudonymised source codes for the identifier review, mode 600, never deposited).
 Prints CONVERT_DONE on success (every recording converted with an exact round trip) or CONVERT_FAIL <reason>.
 """
 from __future__ import annotations
@@ -34,8 +34,8 @@ VENDOR = {'shimadzu_txt': read_shimadzu_txt, 'nirskit_mat': read_nirskit_mat, 'h
 from .snirf_io import read_snirf, sanitized_copy, source_event_rows, write_snirf
 from .stage import Stager
 
-R5 = '/voyager/ceph/groups/sdp190/bpinto/fnirs500-20261103'
-R6 = '/voyager/ceph/groups/sdp190/bpinto/fnirs-bids-20261104'
+R5 = '${CONVERTER_DIR:-.}'
+R6 = '${DATASET_ROOT:-.}'
 CENSUS = f'{R5}/census/fnirs_datasets_papers.csv'
 RECDIR = f'{R5}/census/measure3/rec'
 FORMAT_PRIORITY = ['snirf', 'nirs', 'nirx']
@@ -195,7 +195,7 @@ class Labeler:
 
 
 def census_subject_fn():
-    sys.path.insert(0, os.path.join(os.path.dirname(os.path.dirname(os.path.abspath(__file__))), 'fnirs500'))
+    sys.path.insert(0, os.path.join(os.path.dirname(os.path.dirname(os.path.abspath(__file__))), 'source_tools'))
     try:
         from census import subject_from_path
         return lambda p: subject_from_path(p)[0]

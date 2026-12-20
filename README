@@ -2,98 +2,61 @@
 
 [![Paper DOI](https://img.shields.io/badge/Paper%20DOI-10.1371%2Fjournal.pone.0319702-blue)](https://doi.org/10.1371/journal.pone.0319702)
 
-NEMAR copy of a public fNIRS data release, converted to BIDS-NIRS (BIDS 1.10, SNIRF). Please cite the original release.
-
-## Original description (repository metadata, shortened)
-
-The data contains fNIRS recordings for two groups under stimulation, i.e., tACS and
-
-
-## Citation and contact
-
-Upstream source release: Khan, M. N. Afzal (2025). "tACS and Sham Data.zip" (Version 1). Figshare. https://doi.org/10.6084/m9.figshare.28309157.v1. This deposit is a BIDS-NIRS (SNIRF 1.1) conversion of the raw continuous-wave fNIRS recordings from that release, preserving the original sample values, sampling rates, channel lists, and event markers.
-
-## Source
-
-- Repository: figshare (figshare:28309157)
-- Upstream record title (repository metadata): tACS and Sham Data.zip
-- Dataset DOI: https://doi.org/10.6084/m9.figshare.28309157.v1 (Version 1)
-- URL: https://doi.org/10.6084/m9.figshare.28309157.v1
-- Creators (repository metadata): Khan, M. N. Afzal
-- Publication year: 2025
-- Licence stated by the source: CC-BY-4.0 (https://creativecommons.org/licenses/by/4.0/legalcode)
-- Associated paper: doi:10.1371/journal.pone.0319702 (Impact of transcranial alternating current stimulation on psychological stress: A functional near-infrared spectroscopy study) [paper link (confirmed, reverse)]
-
-
-## Licence and ethics status (2026-12-01)
-
-- Licence recorded for this deposit: CC-BY-4.0 (matching the Creative Commons Attribution 4.0 International licence of the pinned upstream release).
-- Ethics approvals recorded in dataset_description.json: The study was conducted in accordance with the latest Helsinki Declaration, after obtaining authorization from the Institutional Review Board (IRB) of the American University of Sharjah [52].
-
+NEMAR copy of the public fNIRS release, converted to BIDS-NIRS (BIDS 1.10.0, SNIRF). The dataset is licensed CC-BY-4.0. Please cite the original release and associated paper.
 
 ## At a glance
 
-- 39 participant(s); 78 SNIRF recording(s); task(s): unknown; device (sidecar): NIRx Medizintechnik GmbH NIRSport2; sampling 10.1725 Hz (raw continuous-wave intensity preserved in SNIRF 1.1; details in Conversion below).
+- Subjects: 39 (`sub-01` through `sub-39).
+- Sessions: none; the recordings are organized by `run-1` and `run-2` within each subject.
+- Recordings: 78 SNIRF files (two runs per subject).
+- Tasks: `unknown` in the BIDS filenames.
+- Channel counts: every one of the 78 recordings has `channel_counts=40`, verified from its matching `*_channels.tsv` file.
+- Sampling rates: every one of the 78 recordings has `sampling_rates_hz=10.1725`, verified from its matching `*_nirs.json` file.
+- Device metadata: NIRx Medizintechnik GmbH NIRSport2; wavelengths 760 and 850 nm; raw continuous-wave intensity.
 
-## Contents of this copy
+## Source and citation
 
-- Recordings converted: 78 of 78 selected (snirf files in the release); subjects: 39; total duration: 16.822 h.
-- fNIRS recording files found by the census, by format: {'snirf': 78, 'nirs': 78, 'nirx': 78, 'listing_copies': 4}. Only the snirf files were converted.
-- Other files in the release, not converted (file type: count, from the census inventory): {'nirs': 85, 'wl1': 85, 'wl2': 85, 'roh': 85, 'hdr': 85, 'mat': 85, 'tri': 84}. They stay available from the source repository.
-- Tasks (BIDS task labels): unknown.
-- Device (census): NIRx.
-- Wavelengths (census, nm): 760; 850.
-- Signal type (census): raw CW intensity (Homer .nirs d); raw CW intensity (NIRx .wl1/.wl2); raw CW intensity (SNIRF dataType 1).
-- BIDS channel types in the converted files (channel count over all runs): {'NIRSCWAMPLITUDE': 3120}. channels.tsv units are n/a unless the SNIRF file states a dataUnit.
+The upstream release is Khan, M. N. Afzal (2025), “tACS and Sham Data.zip,” Figshare, Version 1: https://doi.org/10.6084/m9.figshare.28309157.v1. The associated paper is Khan et al. (2025), “Impact of transcranial alternating current stimulation on psychological stress: A functional near-infrared spectroscopy study”: https://doi.org/10.1371/journal.pone.0319702.
 
-## Participants
+## Licence and ethics
 
-- participants.tsv lists the 39 converted subjects. The release has no per-subject demographic table, so only participant_id is given.
-- The release holds folders for 39 participants; the paper reports 40. Group (tACS or sham) per participant is not given in the release folder structure.
+The dataset licence is CC-BY-4.0. The source licence and rights information are recorded in `sourcedata/LICENCE-source.txt`. The study ethics statement is recorded in `dataset_description.json`.
 
-## Conversion
+## Conversion notes
 
-- SNIRF files were copied object by object (signals, time, probe, stimuli and auxiliary groups unchanged). Only /nirs/metaDataTags was rewritten: SubjectID set to the BIDS label, MeasurementDate reduced to year-month-01 at conversion and later set to 1 January of the recording year (see CHANGES; set to unknown when the tag held no date), and tags outside a technical allow-list (units, manufacturer, model, software version, measurement time of day) dropped.
-- Subject labels: plain source codes are kept; other source codes (names, initials, dates in folder names) are replaced by p###. The source-code to BIDS-label mapping (`subject_map.tsv`) and the redundant upstream archive (`tACS and Sham Data.zip`) are omitted from this BIDS repository; the upstream release remains available at https://doi.org/10.6084/m9.figshare.28309157.v1.
-- No signal was filtered, resampled, cropped or rescaled. The conversion was checked by re-reading every output SNIRF and comparing samples, time vector and channel list with the source file (all equal), and by counting events independently in the source.
-- 78 of 78 converted files open with mne.io.read_raw_snirf (MNE-Python).
+The conversion preserves signal samples, time vectors, channel lists, probe information, and event markers in SNIRF. No signal was filtered, resampled, cropped, or rescaled. Measurement dates were de-identified to 1 January of the recording year, as documented in `CHANGES`.
 
-## Optode positions
+The source release has 39 participant folders here and the paper reports 40 participants; the deposited data were retained as released. Three unassignable recordings in a whole-day archive were not converted because they could not be assigned to a participant. `sub-06` contains additional trigger codes 3–5, which are retained.
 
-- Positions stored in the source files were kept as they are (dimensions seen: [3]). The coordinate frame is not stated in the files, so coordsystem.json says Other.
-- Census position class: (a) MNI / template 3D.
+## Source data, code, and derivatives
 
-## Events
+- `sourcedata/figshare_28309157/MANIFEST.tsv`: upstream file inventory and checksums.
+- `sourcedata/figshare_28309157/EXCLUDED.tsv`: source files not retained in this repository, with reasons.
+- `sourcedata/paper/10.1371_journal.pone.0319702.txt`: plain-text paper extract; `sourcedata/paper/LICENSE.txt` records its licence.
+- `code/`: conversion, processing, quality-control, and paper-matching materials; see `code/README`.
+- `derivatives/neuralreport/`: four-file quality-control report.
+- `derivatives/fnirs-montage/`: optode and channel position derivative.
 
-- 3650 events over all runs, one events.tsv per run with events; trial_type is the stimulus name in the source file.
-- Condition labels found by the census: 1; 2; 3; 4; 5.
+## Directory layout
 
-## Known gaps
-
-- Three recordings in a whole-day archive inside the S27 folder (about 358 s, 105 s and 5 s) were left out: they cannot be assigned to a participant. The archive's other members are identical copies of the S26 and S27 recordings converted here..
-- sub-06 holds extra trigger codes 3-5 at short intervals; they are kept as recorded..
-
-## Source data, code and quality checks (version 1.0.2)
-
-- sourcedata/figshare_28309157/: upstream release manifest (`MANIFEST.tsv`) and screening log (`EXCLUDED.tsv`); the redundant upstream archive `tACS and Sham Data.zip` and `subject_map.tsv` are omitted (available at https://doi.org/10.6084/m9.figshare.28309157.v1; see `sourcedata/README`).
-- derivatives/neuralreport/: 4-file NeuralReport quality-control summary (`dataset_description.json`, `README.md`, `summary.json`, `report.html`).
-- code/: the conversion code and inputs used for this copy, run.sh to reproduce it from sourcedata/, review and gate reports.
-- code/processing/: one-command fNIRS processing (`python code/processing/fnirs_pipeline.py --config code/processing/config.py`), see code/processing/README.
-- code/qc/: unit check OK; channel layout CONSISTENT, 1 outlier recordings.
-- sourcedata/paper/10.1371_journal.pone.0319702.txt: plain text of the open-access paper (CC-BY; see sourcedata/paper/LICENSE.txt). The PDF is not included in this copy; the paper is cited by DOI.
-
-## Paper and verification
-
-- Paper: M. N. Afzal Khan (first author) (2025). Impact of transcranial alternating current stimulation on psychological stress: A functional near-infrared spectroscopy study. PLoS ONE. https://doi.org/10.1371/journal.pone.0319702
-- Association with this dataset: confirmed (data statement: data DOI 10.6084/m9.figshare.28309157 / deposit ReferencesAndLinks doi:10.6084/m9.figshare.28309157 and doi:10.1371/journal.pone.0319702; N: 40 participants (tACS and control groups) / deposit 39 sub-* folders (78 recordings); task: Stroop colour-word task as stressor, before and after tACS or sham / deposit TaskName unknown, 2 recordings per subject; device: NIRx NIRSport2, 8 emitters, 7 detectors over PFC, 760/850 nm, 10.17 Hz / deposit NIRx Medizintechnik GmbH, NIRSport 2, 8 src, 7 det, 20 pairs, 760/850 n [...]; authors: Khan M.N.A., Badr Y., Prasad S.M., Tariq U., ... (American University of Sharjah) / deposit Authors: Khan, M. N. Afzal (figshare creator)).
-- Checked against this deposit at commit 90189a36354d (match in code/paper_match/match.json; every fact with deposit value, paper value, verdict, quote and source/page in code/paper_match/MATCH.md).
-- Copy in this deposit: sourcedata/paper/10.1371_journal.pone.0319702.txt (CC-BY; see sourcedata/paper/LICENSE.txt). The PDF is not included.
-- Agrees (5): device.make (NIRx); device.wavelengths_nm (760, 850); device.sampling_rate_hz (10.17); placement.n_sources (8); placement.n_detectors (7).
-- Filled in from the paper (3): ManufacturersModelName = NIRSport2 in *_nirs.json (78 files) (doi:10.1371/journal.pone.0319702, page 6, paragraph 21; note: written 'NIR - Sport2' in the PDF text); NIRSPlacementScheme = montage relative to the 10-20 system, with reference to Fpz, over prefrontal cortex (see README) in *_nirs.json (78 files) (doi:10.1371/journal.pone.0319702, page 6, paragraph 21; rule: descriptive); EthicsApprovals = "The study was conducted in accordance with the latest Helsinki Declaration, after obtaining authorization from the Institutional Review Board (IRB) of the American University of Sharjah [52]." in dataset_description.json (doi:10.1371/journal.pone.0319702, page 4, paragraph 17).
-- Stated by the paper, not in the BIDS metadata of this deposit (documented in MATCH.md, not written into data or participant files) (2): placement.regions (prefrontal cortex); participants.population (adults).
-- Disagrees (1): participants.n: deposit 39, paper 40. The data were kept; see Known issues.
-- Ethics (paper): "The study was conducted in accordance with the latest Helsinki Declaration, after obtaining authorization from the Institutional Review Board (IRB) of the American University of Sharjah [52]." (doi:10.1371/journal.pone.0319702, Section 2.1); consent: "A consent form was signed before the experiment commenced.".
-
-## Known issues
-
-- Paper/report check, participants.n: the paper states 40 (doi:10.1371/journal.pone.0319702, page 4, paragraph 17); the deposited data show 39 (match note: randomly assigned to tACS and control (sham) groups; the deposit has 39 subjects). The data were kept as released (raw data are the reference).
+```text
+LICENSE
+CHANGES
+dataset_description.json
+README
+participants.tsv
+participants.json
+task-unknown_events.json
+code/
+derivatives/fnirs-montage/
+derivatives/neuralreport/
+sourcedata/figshare_28309157/MANIFEST.tsv
+sourcedata/figshare_28309157/EXCLUDED.tsv
+sourcedata/paper/10.1371_journal.pone.0319702.txt
+sourcedata/paper/LICENSE.txt
+sub-01/ ... sub-39/
+  nirs/*_channels.tsv
+  nirs/*_events.tsv
+  nirs/*_nirs.json
+  nirs/*_nirs.snirf
+```

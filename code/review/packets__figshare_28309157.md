@@ -1,9 +1,9 @@
 # Review packet: figshare_28309157
 
 - cid: figshare:28309157 | family: snirf | census format: nirs; nirx; snirf | device: NIRx | licence: CC-BY-4.0 | census hours 16.95 | census participants 39
-- BIDS tree: /voyager/ceph/groups/sdp190/bpinto/fnirs-bids-20261104/work/figshare_28309157/bids
-- converter snapshot: /voyager/ceph/groups/sdp190/bpinto/fnirs-bids-20261104/code/e51079b965/scripts/fnirs_bids (commit e51079b965)
-- dataset config: /voyager/ceph/groups/sdp190/bpinto/fnirs-bids-20261104/code/e51079b965/scripts/fnirs_bids/configs/figshare_28309157.json
+- BIDS tree: ${DATASET_ROOT:-.}<PATH_TO_DATA>/figshare_28309157/bids
+- converter snapshot: ${DATASET_ROOT:-.}/code/e51079b965/scripts/fnirs_bids (commit e51079b965)
+- dataset config: ${DATASET_ROOT:-.}/code/e51079b965/scripts/fnirs_bids/configs/figshare_28309157.json
 
 ## Gate report
 ```json
@@ -95,7 +95,7 @@
 ## dataset_description.json
 ```
 {
-  "Name": "Impact of transcranial alternating current stimulation on psychological stress (fNIRS, tACS and sham)",
+  "Name": "Prefrontal fNIRS Recordings During Stroop Stress Before and After tACS or Sham Stimulation",
   "BIDSVersion": "1.10.0",
   "DatasetType": "raw",
   "License": "CC-BY-4.0",
@@ -108,7 +108,7 @@
   ],
   "GeneratedBy": [
     {
-      "Name": "fnirs_bids converter (ieeg-discovery-agent, scripts/fnirs_bids)",
+      "Name": "BIDS-NIRS converter (scripts/fnirs_bids)",
       "Version": "e51079b965",
       "CodeURL": "https://github.com/bruAristimunha/ieeg-discovery-agent/tree/fnirs-bids/scripts/fnirs_bids",
       "Description": "Conversion of the public release to BIDS-NIRS"
@@ -179,7 +179,7 @@ sub-39
 ```
 ## README
 ```
-# Impact of transcranial alternating current stimulation on psychological stress (fNIRS, tACS and sham)
+# Prefrontal fNIRS Recordings During Stroop Stress Before and After tACS or Sham Stimulation
 
 NEMAR copy of a public fNIRS data release, converted to BIDS-NIRS (BIDS 1.10, SNIRF).
 

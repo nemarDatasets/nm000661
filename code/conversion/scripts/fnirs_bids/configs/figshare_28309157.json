@@ -1,5 +1,5 @@
 {
- "name": "Impact of transcranial alternating current stimulation on psychological stress (fNIRS, tACS and sham)",
+ "name": "Prefrontal fNIRS Recordings During Stroop Stress Before and After tACS or Sham Stimulation",
  "exclude_regex": "/S27/\\d{4}-\\d\\d-\\d\\d\\.zip!\\d{4}-\\d\\d-\\d\\d_00[146]/",
  "known_gaps": [
   "Three recordings in a whole-day archive inside the S27 folder (about 358 s, 105 s and 5 s) were left out: they cannot be assigned to a participant. The archive's other members are identical copies of the S26 and S27 recordings converted here.",

@@ -4,7 +4,7 @@
 - Association: confirmed (data statement: data DOI 10.6084/m9.figshare.28309157 / deposit ReferencesAndLinks doi:10.6084/m9.figshare.28309157 and doi:10.1371/journal.pone.0319702; N: 40 participants (tACS and control groups) / deposit 39 sub-* folders (78 recordings); task: Stroop colour-word task as stressor, before and after tACS or sham / deposit TaskName unknown, 2 recordings per subject; device: NIRx NIRSport2, 8 emitters, 7 detectors over PFC, 760/850 nm, 10.17 Hz / deposit NIRx Medizintechnik GmbH, NIRSport 2, 8 src, 7 det, 20 pairs, 760/850 n [...]; authors: Khan M.N.A., Badr Y., Prasad S.M., Tariq U., ... (American University of Sharjah) / deposit Authors: Khan, M. N. Afzal (figshare creator)).
 - Checked against commit 90189a36354d of this dataset.
 - Licence of the copy used: CC-BY.
-- Quotes are verbatim from the paper/report; quotes that the privacy screen flags are withheld (source/page kept).
+- Quotes are verbatim from the paper/report; quotes that the identifier review flags are withheld (source/page kept).
 - Verdicts: agree = same value; fill = stated by the paper/report, missing in the deposit; disagree = different value (the data are kept; see README Known issues).
 
 | fact | deposit value | paper value | verdict | quote | source/page |

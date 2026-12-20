@@ -6,7 +6,7 @@
 # (<CONVERTER_DIR>/source-data/figshare/28309157). Archives are staged (extracted) into the work dir. Output is a new BIDS tree; compare with this one.
 set -euo pipefail
 ROOT=$(cd "$1" && pwd); OUT=$2; WORK=${3:-$(mktemp -d)}
-HERE=$ROOT/code/conversion
+HERE=<PATH_TO_DATA>/code/conversion
 cd "$HERE/scripts"
-python "$HERE/reproduce.py" --id figshare_28309157 --source "$ROOT/sourcedata/figshare_28309157" --inputs "$HERE/inputs" \
+python "$HERE/reproduce.py" --id figshare_28309157 --source "<PATH_TO_DATA>/sourcedata/figshare_28309157" --inputs "$HERE/inputs" \
   --out "$OUT" --work "$WORK" --config "fnirs_bids/configs/figshare_28309157.json" --commit e51079b965

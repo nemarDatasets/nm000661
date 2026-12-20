@@ -4,7 +4,7 @@ Usage (inside a conversion run):
   python -m fnirs_bids.convert --id <plan id> --out <bids dir> --work <work dir> [--config configs/<id>.json]
          [--commit <sha>] [--limit N]
 
-Inputs: R6/plan/plan.tsv row, census row (fnirs_datasets_papers.csv) and the census measure record listing every
+Inputs: <CONVERTER_DIR>/plan/plan.tsv row, census row (fnirs_datasets_papers.csv) and the census measure record listing every
 recording (virtual path, format, fingerprint). The download tree is read-only; archive members are staged in --work.
 Outputs: the BIDS tree; <work>/conversion_report.json (per-recording round-trip, events and channel checks);
 <work>/forbidden_tokens.txt (pseudonymised source codes for the identifier review, mode 600, never deposited).
@@ -34,8 +34,8 @@ VENDOR = {'shimadzu_txt': read_shimadzu_txt, 'nirskit_mat': read_nirskit_mat, 'h
 from .snirf_io import read_snirf, sanitized_copy, source_event_rows, write_snirf
 from .stage import Stager
 
-R5 = '${CONVERTER_DIR:-.}'
-R6 = '${DATASET_ROOT:-.}'
+<DATA_ROOT> = '${<CONVERTER_DIR>:-.}'
+<CONVERTER_DIR> = '${DATASET_ROOT:-.}'
 CENSUS = f'{R5}/census/fnirs_datasets_papers.csv'
 RECDIR = f'{R5}/census/measure3/rec'
 FORMAT_PRIORITY = ['snirf', 'nirs', 'nirx']

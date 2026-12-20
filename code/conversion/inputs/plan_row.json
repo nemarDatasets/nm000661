@@ -13,6 +13,6 @@
  "size_gb": "0.82",
  "n_files": "1",
  "bids_compliant": "no",
- "local_path": "${CONVERTER_DIR:-.}/data/figshare/28309157",
+ "local_path": "${<CONVERTER_DIR>:-.}/data/figshare/28309157",
  "title": "tACS and Sham Data.zip"
 }

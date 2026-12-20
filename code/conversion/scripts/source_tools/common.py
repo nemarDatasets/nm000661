@@ -20,10 +20,10 @@ import urllib.error
 import urllib.parse
 import urllib.request
 
-UA = 'eegdash-source_tools/0.1 (mailto:b.aristimunha@gmail.com)'
+UA = 'eegdash-source_tools/0.1 (mailto:maintainer@example.org)'
 WORK = os.environ.get('WORK_LOCAL', '/work')
 CACHE = os.path.join(WORK, 'cache')
-R5 = os.environ.get('R5', '${CONVERTER_DIR:-.}')
+<DATA_ROOT> = os.environ.get('R5', '${<CONVERTER_DIR>:-.}')
 JOB = os.environ.get('JOB_NAME', 'local')
 os.makedirs(CACHE, exist_ok=True)
 

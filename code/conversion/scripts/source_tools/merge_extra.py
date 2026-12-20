@@ -1,4 +1,4 @@
-"""Merge the OpenAlex/Exa/OSF-related lane outputs (R5/extra, auxiliary process b098fd36) into R5/verify (idempotent).
+"""Merge the OpenAlex/Exa/OSF-related lane outputs (<DATA_ROOT>/extra, auxiliary process b098fd36) into <DATA_ROOT>/verify (idempotent).
 
     python3 merge_extra.py R5
 

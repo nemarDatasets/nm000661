@@ -15,7 +15,7 @@ from pathlib import Path
 sys.path.insert(0, str(Path(__file__).resolve().parent.parent / 'fnirs'))
 import literature as L  # noqa: E402
 
-OLD = Path('${CONVERTER_DIR:-.}/literature/cache')
+OLD = Path('${<CONVERTER_DIR>:-.}/literature/cache')
 YEARS = ' AND PUB_YEAR:[2015 TO 2026]'
 NIRS_BRAIN = ('("near-infrared spectroscopy" OR "near infrared spectroscopy" OR NIRS) AND (brain OR cortex OR cortical '
               'OR prefrontal OR cerebral OR hemodynamic OR haemodynamic OR neural OR cognitive OR infant OR hyperscanning)')

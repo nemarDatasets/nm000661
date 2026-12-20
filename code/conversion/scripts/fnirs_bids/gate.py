@@ -14,7 +14,7 @@ from collections import Counter
 
 from .privacy import scan_tree
 
-VALIDATOR = '${CONVERTER_DIR:-.}/env/bin/bids-validator-deno'
+VALIDATOR = '${<CONVERTER_DIR>:-.}/env/bin/bids-validator-deno'
 
 
 def run_validator(tree, exe, out_json):

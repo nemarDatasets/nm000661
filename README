@@ -6,8 +6,8 @@ NEMAR copy of the public fNIRS release, converted to BIDS-NIRS (BIDS 1.10.0, SNI
 
 ## At a glance
 
-- Subjects: 39 (`sub-01` through `sub-39).
-- Sessions: none; the recordings are organized by `run-1` and `run-2` within each subject.
+- Subjects: 39 (`sub-01` through `sub-39`).
+- Sessions: none (0 sessions); the recordings are organized by `run-1` and `run-2` within each subject.
 - Recordings: 78 SNIRF files (two runs per subject).
 - Tasks: `unknown` in the BIDS filenames.
 - Channel counts: every one of the 78 recordings has `channel_counts=40`, verified from its matching `*_channels.tsv` file.

@@ -1,5 +1,7 @@
 # Prefrontal fNIRS Recordings During Stroop Stress Before and After tACS or Sham Stimulation
 
+The original source files (sourcedata/) are not part of this NEMAR copy: they were removed on 2026-12-25. Statements below about sourcedata/ describe earlier versions.
+
 [![Paper DOI](https://img.shields.io/badge/Paper%20DOI-10.1371%2Fjournal.pone.0319702-blue)](https://doi.org/10.1371/journal.pone.0319702)
 
 NEMAR copy of the public fNIRS release, converted to BIDS-NIRS (BIDS 1.10.0, SNIRF). The dataset is licensed CC-BY-4.0. Please cite the original release and associated paper.

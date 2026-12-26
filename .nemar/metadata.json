@@ -2,8 +2,8 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "tACS and Sham Data.zip",
-  "description": "This dataset contains prefrontal functional near-infrared spectroscopy (fNIRS) recordings from 39 participants performing a Stroop-based psychological stress task before and after transcranial alternating current stimulation (tACS) or sham stimulation. Data were acquired with a NIRx NIRSport2 system (760 and 850 nm, 40 channels, ~10.17 Hz) and are organized in BIDS-NIRS (SNIRF) format with two runs per subject. It supports investigation of tACS effects on psychological stress.",
-  "methods_description": "Continuous-wave fNIRS recordings were acquired over prefrontal cortex with a NIRx NIRSport2 device at 760 and 850 nm, 40 channels, sampling rate 10.1725 Hz, with two runs per subject (before and after tACS or sham). Data were converted to SNIRF/BIDS-NIRS without filtering, resampling, or rescaling.",
+  "description": "This dataset contains functional near-infrared spectroscopy (fNIRS) recordings from 39 participants, collected to examine the effect of transcranial alternating current stimulation (tACS) versus sham stimulation on psychological stress. Data were recorded with a NIRx NIRSport2 system (760 and 850 nm, 40 channels) in two runs per subject. It is a BIDS-NIRS (SNIRF) conversion of the public figshare release.",
+  "methods_description": "Continuous-wave fNIRS was recorded with a NIRx NIRSport2 device at about 10.17 Hz using 760 and 850 nm wavelengths and 40 channels. Each subject has two runs stored as SNIRF files with event markers. The conversion to BIDS did not filter, resample, crop, or rescale the signals.",
   "license": "CC-BY-4.0",
   "dataset_type": "raw",
   "authors": {
@@ -14,22 +14,23 @@
       "term": "fNIRS"
     },
     {
-      "term": "Transcranial alternating current stimulation"
+      "term": "Spectroscopy, Near-Infrared",
+      "subject_scheme": "MeSH",
+      "value_uri": "http://id.nlm.nih.gov/mesh/D019265"
+    },
+    {
+      "term": "transcranial alternating current stimulation"
+    },
+    {
+      "term": "sham stimulation"
+    },
+    {
+      "term": "psychological stress"
     },
     {
       "term": "Stress, Psychological",
       "subject_scheme": "MeSH",
-      "scheme_uri": "https://id.nlm.nih.gov/mesh/",
       "value_uri": "http://id.nlm.nih.gov/mesh/D013315"
-    },
-    {
-      "term": "Stroop task"
-    },
-    {
-      "term": "prefrontal cortex"
-    },
-    {
-      "term": "sham stimulation"
     }
   ],
   "related_identifiers": [
@@ -79,5 +80,5 @@
     ".txt",
     ".yml"
   ],
-  "source_hash": "415753451035970b720dd908d90075ea6007a88ba2d0beae6804afdfd00cec6e"
+  "source_hash": "ce0dc718d3bf0c5084e480232c30a4ada1bde7cfe887e70e996b61e3a14d5019"
 }

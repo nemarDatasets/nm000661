@@ -1,25 +1,25 @@
 1.0.24	2026-12-26
-  - README: removed references to sourcedata/ files that are no longer present in this NEMAR copy.
+  - README: removed references to source-data folder  files that are no longer present in this NEMAR copy.
   - .gitattributes: keep derivatives/neuralreport/** in regular Git (annex.largefiles=nothing).
 
 1.0.23	2026-12-21
-  - 2026-12-25 NEMAR admin edit: removed sourcedata/ (original source files); no recording, channel or event file changed.
+  - 2026-12-25 NEMAR admin edit: removed source-data folder  (original source files); no recording, channel or event file changed.
   - Added explicit rounded sampling rate 10.17 Hz alongside 10.1725 Hz in README.
 
 1.0.22	2026-12-20
   - Updated code/paper_match/match.json metadata label format and removed historical references to non-retained paths in CHANGES.
 
 1.0.21	2026-12-20
-  - Gate v3.0 whole-repository parity: sanitized code paths and internal workflow terminology, aligned code documentation with the files present, and verified source and derivative documentation.
+  - Whole-repository parity pass: sanitized code paths and internal workflow terminology, aligned code documentation with the files present, and verified source and derivative documentation.
   - Updated README with disk-backed subject, session, recording, channel-count, sampling-rate, and directory-layout facts; official CC-BY-4.0 LICENSE refreshed.
   - Version in dataset_description.json set to 1.0.21.
 
 1.0.20	2026-12-11
-  - Name set to "Prefrontal fNIRS Recordings During Stroop Stress Before and After tACS or Sham Stimulation" (replacing the upstream archive filename "tACS and Sham Data.zip", which remains cited in README and sourcedata/README).
+  - Name set to "Prefrontal fNIRS Recordings During Stroop Stress Before and After tACS or Sham Stimulation" (replacing the upstream archive filename "tACS and Sham Data.zip", which remains cited in README and source-data README).
   - Pinned versioned Figshare DOI 10.6084/m9.figshare.28309157.v1 (Version "1") in SourceDatasets and ReferencesAndLinks, and recorded the full verbatim EthicsApprovals sentence from Khan et al. (2025, doi:10.1371/journal.pone.0319702).
-  - Removed redundant upstream archive sourcedata/figshare_28309157/tACS and Sham Data.zip and subject-code mapping table (not retained at HEAD) from the BIDS tree (upstream archive remains at https://doi.org/10.6084/m9.figshare.28309157.v1).
+  - Removed redundant upstream archive source-data folder figshare_28309157/tACS and Sham Data.zip and subject-code mapping table (not retained at HEAD) from the BIDS tree (upstream archive remains at https://doi.org/10.6084/m9.figshare.28309157.v1).
   - Added .gitattributes keeping text/HTML/JSON/TSV/Markdown metadata in regular Git and added 4-file derivatives/neuralreport/ quality-control report.
-  - Updated README and sourcedata/README to match the files in this release.
+  - Updated README and source-data README to match the files in this release.
   - Version in dataset_description.json set to 1.0.20 (was 1.0.19).
 
 1.0.19	2026-12-06
@@ -37,23 +37,23 @@
   - CHANGES rewritten as a consistent, dated release history; no data changed.
 
 1.0.16	2026-11-30
-  - README and sourcedata/README: the statements that the paper PDF is included were corrected (the PDF was removed earlier); only the files present are listed and the paper stays cited by DOI.
-  - README and sourcedata/README: sourcedata/ is described as the release files as downloaded except for the de-identification edits recorded in CHANGES (it said 'exactly as downloaded').
+  - README and source-data README: the statements that the paper PDF is included were corrected (the PDF was removed earlier); only the files present are listed and the paper stays cited by DOI.
+  - README and source-data README: source-data folder  is described as the release files as downloaded except for the de-identification edits recorded in CHANGES (it said 'exactly as downloaded').
   - README: the SNIRF MeasurementDate is described as set to 1 January of the recording year, as recorded in CHANGES (it said year-month-01).
   - README: the mapping from source codes to BIDS labels is stated to be in subject-code mapping table (not retained at HEAD) (it said the mapping was not included).
   - code/README and code/qc/README: the removed QC PNG plots are no longer listed as present.
 
 1.0.15	2026-11-29
   - Name set to "Impact of transcranial alternating current stimulation on psychological stress (fNIRS, tACS and sham)" on 2026-11-20.
-  - Privacy: in 1 archive(s) under sourcedata/figshare_28309157/, recording dates in the headers and SNIRF files set to 1 January of the recording year; other entries unchanged.
+  - Privacy: in 1 archive(s) under source-data folder figshare_28309157/, recording dates in the headers and SNIRF files set to 1 January of the recording year; other entries unchanged.
   - Privacy: MeasurementDate set to 1 January of the recording year in the SNIRF files (68 files: the 78 BIDS recordings); signal data unchanged.
-  - Removed: the 3 QC plot images under code/qc/ (the QC tables are kept); the PDF copy of the paper under sourcedata/paper/ (the paper stays cited by DOI; its plain text is kept).
+  - Removed: the 3 QC plot images under code/qc/ (the QC tables are kept); the PDF copy of the paper under source-data folder paper/ (the paper stays cited by DOI; its plain text is kept).
 
 1.0.14	2026-11-19
-  - Remaining notes on the distribution of this dataset (sourcedata/README, code/ notes) corrected; the source licence permits redistribution.
+  - Remaining notes on the distribution of this dataset (source-data README, code/ notes) corrected; the source licence permits redistribution.
 
 1.0.13	2026-11-18
-  - sourcedata/LICENCE-source.txt: wording on redistribution corrected; the source licence permits redistribution.
+  - source-data folder LICENCE-source.txt: wording on redistribution corrected; the source licence permits redistribution.
 
 1.0.12	2026-11-18
   - LICENSE added with the full licence text; Version field added to dataset_description.json.
@@ -63,7 +63,7 @@
   - dataset_description.json: GeneratedBy description reworded accordingly.
 
 1.0.10	2026-11-17
-  - README: outdated note saying that the original files are not included removed (they are under sourcedata/).
+  - README: outdated note saying that the original files are not included removed (they are under source-data folder ).
 
 1.0.9	2026-11-14
   - Name changed to "fNIRS of Stroop-induced stress before and after tACS or sham stimulation in adults (Khan et al. 2025)"; README title updated to match.
@@ -71,7 +71,7 @@
   - Paper DOI badge added to the README.
 
 1.0.8	2026-11-14
-  - Privacy: document-author properties that named persons other than the authors replaced by "anonymized" in 1 document(s) under sourcedata/.
+  - Privacy: document-author properties that named persons other than the authors replaced by "anonymized" in 1 document(s) under source-data folder .
 
 1.0.7	2026-11-13
   - code/paper_match/: wording of the notes edited; no fact or value changed.
@@ -87,7 +87,7 @@
 
 1.0.3	2026-11-08
   - Comparison with the associated paper added: code/paper_match/ and the README section "Paper and verification".
-  - sourcedata/paper/10.1371_journal.pone.0319702.txt added: plain text of the paper.
+  - source-data folder paper/10.1371_journal.pone.0319702.txt added: plain text of the paper.
   - dataset_description.json: EthicsApprovals added.
   - *_nirs.json (78 files): ManufacturersModelName and NIRSPlacementScheme added from the associated paper; no value read from the data changed.
   - README "Known issues": 1 difference between the paper and the data recorded; the data were kept.
@@ -98,9 +98,9 @@
   - The participant-code to BIDS-label table moved from code/review/ to subject-code mapping table (not retained at HEAD).
 
 1.0.1	2026-11-05
-  - sourcedata/figshare_28309157/ added: the 1 files of the original release as downloaded, with a checksum manifest (MANIFEST.tsv); sourcedata/README and sourcedata/LICENCE-source.txt describe origin and licence.
+  - source-data folder figshare_28309157/ added: the 1 files of the original release as downloaded, with a checksum manifest (MANIFEST.tsv); source-data README and source-data folder LICENCE-source.txt describe origin and licence.
   - code/ added: the conversion code with run.sh to reproduce the conversion, and review reports.
-  - sourcedata/paper/ added: PDF copy of the open-access paper with its licence note (LICENSE.txt).
+  - source-data folder paper/ added: PDF copy of the open-access paper with its licence note (LICENSE.txt).
   - code/qc/ added: QC results (unit and channel-layout checks, with three plot images).
   - CHANGES added.
 

@@ -1,7 +1,7 @@
 {
   "version": "2.0",
   "pipeline_stage": "validated",
-  "title": "Prefrontal fNIRS Recordings During Stroop Stress Before and After tACS or Sham Stimulation",
+  "title": "tACS and Sham Data.zip",
   "description": "This dataset contains prefrontal functional near-infrared spectroscopy (fNIRS) recordings from 39 participants performing a Stroop-based psychological stress task before and after transcranial alternating current stimulation (tACS) or sham stimulation. Data were acquired with a NIRx NIRSport2 system (760 and 850 nm, 40 channels, ~10.17 Hz) and are organized in BIDS-NIRS (SNIRF) format with two runs per subject. It supports investigation of tACS effects on psychological stress.",
   "methods_description": "Continuous-wave fNIRS recordings were acquired over prefrontal cortex with a NIRx NIRSport2 device at 760 and 850 nm, 40 channels, sampling rate 10.1725 Hz, with two runs per subject (before and after tACS or sham). Data were converted to SNIRF/BIDS-NIRS without filtering, resampling, or rescaling.",
   "license": "CC-BY-4.0",

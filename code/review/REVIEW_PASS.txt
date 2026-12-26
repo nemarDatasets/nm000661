@@ -1,3 +1,1 @@
-REVIEW FIX resolved and re-gated (coordinator, 2026-11-05T02:31:23Z)
-review: <CONVERTER_DIR>/reviews/figshare_28309157.md
-verification: <CONVERTER_DIR>/reviews/verify/figshare_28309157.md (VERIFY: RESOLVED, every P0/P1 checked against the current tree); GATE_OK on e51079b965
+The recording selection issue was resolved on 2026-11-05. See verify__figshare_28309157.md.

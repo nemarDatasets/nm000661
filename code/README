@@ -1,16 +1,17 @@
 # Code for the BIDS-NIRS conversion
 
-This directory contains reproducible conversion, processing, quality-control, and paper-matching materials for **tACS and Sham Data.zip (Khan et al., 2025)**. Paths in scripts are configurable and use `<PATH_TO_DATA>` or `<CONVERTER_DIR>` placeholders where an external input is required.
+This directory contains conversion, processing, and quality-control materials for **tACS and Sham Data.zip (Khan et al., 2025)**. Paths in scripts are configurable and use `<PATH_TO_DATA>` or `<CONVERTER_DIR>` placeholders where an external input is required.
 
 - `conversion/`: conversion entry point, requirements, inputs, and source-data helper scripts.
 - `conversion/scripts/fnirs_bids/`: BIDS-NIRS conversion implementation and the Figshare configuration.
 - `conversion/scripts/source_tools/`: source inventory and literature helper scripts.
-- `pipeline/`: reproducible conversion, enrichment, quality-control, and loading utilities.
+- `pipeline/`: conversion, enrichment, quality-control, and loading utilities.
 - `processing/`: `config.py`, `fnirs_pipeline.py`, and processing documentation.
 - `qc/`: `channels.json`, `recordings.tsv`, and `units.json` quality-control tables.
-- `paper_match/`: paper-to-deposit comparison notes and structured match data.
 - `review/`: conversion and verification reports included in this repository.
 - `track2/`: dataset-level audit records included in this repository.
 - `summary.json`: conversion summary.
 
 The conversion targets the SNIRF recordings under `sub-*/nirs/` and writes BIDS metadata consistent with the root `dataset_description.json` (`License`: `CC-BY-4.0`).
+
+The conversion scripts and review records describe the original conversion. Subsequent privacy edits and task naming are documented in the root CHANGES.

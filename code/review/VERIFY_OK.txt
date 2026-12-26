@@ -1,1 +1,1 @@
-2026-11-05T03:03:09Z nm000661 head=6f30a4945c2579f464b476bd98ff43ec2bd48ce0 remote_main=6f30a4945c2579f464b476bd98ff43ec2bd48ce0 annexed=78 keys=78 exact=78 missing=0 wrong_size=0 sha256_readback=78/78 private=true tags=0 releases=0 publish=none anon_github=404
+Original conversion verification on 2026-11-05 confirmed 78 distinct annex keys and 78 successful SHA-256 readbacks.

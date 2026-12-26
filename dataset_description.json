@@ -14,8 +14,7 @@
     {
       "Name": "BIDS-NIRS converter (scripts/fnirs_bids)",
       "Version": "e51079b965",
-      "CodeURL": "https://github.com/nemarDatasets/nm000661/tree/main/code",
-      "Description": "Conversion of the public release to BIDS-NIRS"
+      "Description": "Conversion of Figshare SNIRF intensity recordings to BIDS-NIRS using code/conversion/scripts/fnirs_bids/"
     }
   ],
   "SourceDatasets": [
@@ -32,5 +31,5 @@
   "Funding": [
     "American University of Sharjah, FRG-23-C-E05"
   ],
-  "Version": "1.0.26"
+  "Version": "1.0.27"
 }

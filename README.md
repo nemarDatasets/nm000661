@@ -6,11 +6,11 @@ This BIDS-NIRS release contains raw prefrontal fNIRS intensities recorded during
 
 M. N. Afzal Khan (2025), *tACS and Sham Data.zip*, Figshare, version 1. https://doi.org/10.6084/m9.figshare.28309157.v1
 
-The [DataCite record for this version](https://api.datacite.org/dois/10.6084/m9.figshare.28309157.v1) specifies Creative Commons Attribution 4.0 International (CC-BY-4.0). See `LICENSE`. Please cite the dataset and the [study by Khan et al.](https://doi.org/10.1371/journal.pone.0319702).
+The [DataCite record for this version](https://api.datacite.org/dois/10.6084/m9.figshare.28309157.v1) specifies Creative Commons Attribution 4.0 International (CC-BY-4.0). The Figshare API leaves its licence fields blank. The text in `LICENSE` follows the versioned DataCite record. Please cite the dataset and the [study by Khan et al.](https://doi.org/10.1371/journal.pone.0319702).
 
 ## Scope and task labels
 
-The paper reports 40 participants. The archive contains 39 participant folders with two directly accessible SNIRF recordings each. All 78 recordings are represented here under 39 participant labels, with no session directories. The conversion excluded duplicate formats, archive copies and three recordings in a nested day archive that could not be assigned to a participant. The original ZIP and paper are available from the links above.
+The paper reports 40 participants. The archive contains 39 participant folders with two directly accessible SNIRF recordings each. All 78 recordings are represented here under 39 participant labels, with no session directories. The conversion excluded duplicate formats, archive copies and three recordings in a nested day archive that could not be assigned to a participant. Of 81 distinct candidate recordings, the 78 assigned runs account for the entire BIDS collection. Four additional files in the nested archive duplicated selected runs. The ZIP and paper are linked above.
 
 `task-stroop` denotes the stress task. Within each participant, `run-1` and `run-2` distinguish the two recordings. The folder structure does not establish stimulation group or which run preceded stimulation. The event tables retain 3,650 markers with 10-second durations. Values 1 through 5 in `trial_type` are source trigger codes with undocumented meanings.
 
@@ -18,7 +18,7 @@ The paper reports 40 participants. The archive contains 39 participant folders w
 
 The paper reports 10.17 Hz acquisition with a NIRSport2. The NIRS sidecars give 10.1725 Hz and identify NIRx Medizintechnik GmbH as manufacturer. Each recording has 40 continuous-wave intensity channels from 20 source–detector pairs at 760 and 850 nm, using eight sources and seven detectors over the prefrontal cortex. Fpz is a placement landmark. The paper's haemoglobin conversion and filtering are separate from these raw recordings.
 
-The conversion retained the signal samples and time vectors. SNIRF subject labels follow the BIDS labels. Measurement dates and clock times are not needed for analysis. Use the relative time vectors and event onsets.
+The conversion retained the signal samples and time vectors. SNIRF subject labels follow the BIDS labels. All SNIRF files use the same placeholder date (1 January 1985) and time (midnight). These values carry no information about the order of visits. Use the relative time vectors and event onsets.
 
 ## Ethics
 

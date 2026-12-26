@@ -1,7 +1,7 @@
 {
   "version": "2.0",
   "pipeline_stage": "validated",
-  "title": "tACS and Sham Data.zip",
+  "title": "tACS and Sham Data.zip (Khan et al., 2025)",
   "description": "This dataset contains functional near-infrared spectroscopy (fNIRS) recordings from 39 participants, collected to examine the effect of transcranial alternating current stimulation (tACS) versus sham stimulation on psychological stress. Data were recorded with a NIRx NIRSport2 system (760 and 850 nm, 40 channels) in two runs per subject. It is a BIDS-NIRS (SNIRF) conversion of the public figshare release.",
   "methods_description": "Continuous-wave fNIRS was recorded with a NIRx NIRSport2 device at about 10.17 Hz using 760 and 850 nm wavelengths and 40 channels. Each subject has two runs stored as SNIRF files with event markers. The conversion to BIDS did not filter, resample, crop, or rescale the signals.",
   "license": "CC-BY-4.0",

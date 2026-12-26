@@ -18,7 +18,7 @@ The paper reports 40 participants. The archive contains 39 participant folders w
 
 The paper reports 10.17 Hz acquisition with a NIRSport2. The NIRS sidecars give 10.1725 Hz and identify NIRx Medizintechnik GmbH as manufacturer. Each recording has 40 continuous-wave intensity channels from 20 source–detector pairs at 760 and 850 nm, using eight sources and seven detectors over the prefrontal cortex. Fpz is a placement landmark. The paper's haemoglobin conversion and filtering are separate from these raw recordings.
 
-The conversion retained the signal samples and time vectors. SNIRF subject labels follow the BIDS labels. All SNIRF files use the same placeholder date (1 January 1985) and time (midnight). These values carry no information about the order of visits. Use the relative time vectors and event onsets.
+The conversion retained the signal samples and time vectors. SNIRF subject labels follow the BIDS labels. All SNIRF files use the same standard placeholder date and midnight time. These values carry no information about the order of visits. Use the relative time vectors and event onsets.
 
 ## Ethics
 

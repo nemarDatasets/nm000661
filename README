@@ -1,6 +1,5 @@
 # Prefrontal fNIRS Recordings During Stroop Stress Before and After tACS or Sham Stimulation
 
-The original source files (sourcedata/) are not part of this NEMAR copy: they were removed on 2026-12-25. Statements below about sourcedata/ describe earlier versions.
 
 [![Paper DOI](https://img.shields.io/badge/Paper%20DOI-10.1371%2Fjournal.pone.0319702-blue)](https://doi.org/10.1371/journal.pone.0319702)
 
@@ -22,7 +21,7 @@ The upstream release is Khan, M. N. Afzal (2025), “tACS and Sham Data.zip,” 
 
 ## Licence and ethics
 
-The dataset licence is CC-BY-4.0. The source licence and rights information are recorded in `sourcedata/LICENCE-source.txt`. The study ethics statement is recorded in `dataset_description.json`.
+The dataset licence is CC-BY-4.0, as recorded in `LICENSE` and `dataset_description.json`. The study ethics statement is recorded in `dataset_description.json`.
 
 ## Conversion notes
 
@@ -30,11 +29,8 @@ The conversion preserves signal samples, time vectors, channel lists, probe info
 
 The source release has 39 participant folders here and the paper reports 40 participants; the deposited data were retained as released. Three unassignable recordings in a whole-day archive were not converted because they could not be assigned to a participant. `sub-06` contains additional trigger codes 3–5, which are retained.
 
-## Source data, code, and derivatives
+## Code and derivatives
 
-- `sourcedata/figshare_28309157/MANIFEST.tsv`: upstream file inventory and checksums.
-- `sourcedata/figshare_28309157/EXCLUDED.tsv`: source files not retained in this repository, with reasons.
-- `sourcedata/paper/10.1371_journal.pone.0319702.txt`: plain-text paper extract; `sourcedata/paper/LICENSE.txt` records its licence.
 - `code/`: conversion, processing, quality-control, and paper-matching materials; see `code/README`.
 - `derivatives/neuralreport/`: four-file quality-control report.
 - `derivatives/fnirs-montage/`: optode and channel position derivative.
@@ -52,10 +48,6 @@ task-unknown_events.json
 code/
 derivatives/fnirs-montage/
 derivatives/neuralreport/
-sourcedata/figshare_28309157/MANIFEST.tsv
-sourcedata/figshare_28309157/EXCLUDED.tsv
-sourcedata/paper/10.1371_journal.pone.0319702.txt
-sourcedata/paper/LICENSE.txt
 sub-01/ ... sub-39/
   nirs/*_channels.tsv
   nirs/*_events.tsv

@@ -1,3 +1,7 @@
+1.0.25	2026-12-26
+  - derivatives/neuralreport: removed internal tier labels from the quality-control report (HTML and summary.json); no recording, channel or event file changed.
+  - LICENSE regenerated as the official CC-BY-4.0 text for publication.
+
 1.0.24	2026-12-26
   - README: removed references to source-data folder  files that are no longer present in this NEMAR copy.
   - .gitattributes: keep derivatives/neuralreport/** in regular Git (annex.largefiles=nothing).

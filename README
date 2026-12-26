@@ -10,7 +10,7 @@ NEMAR copy of the public fNIRS release, converted to BIDS-NIRS (BIDS 1.10.0, SNI
 - Subjects: 39 (`sub-01` through `sub-39`).
 - Sessions: none (0 sessions); the recordings are organized by `run-1` and `run-2` within each subject.
 - Recordings: 78 SNIRF files (two runs per subject).
-- Tasks: `unknown` in the BIDS filenames.
+- Task: `stroop`, the Stroop Color-Word Task that Khan et al. (2025) used to induce stress before and after stimulation. The release does not say which run is before and which is after, does not list the tACS or sham group per participant, and does not define the trigger codes.
 - Channel counts: every one of the 78 recordings has `channel_counts=40`, verified from its matching `*_channels.tsv` file.
 - Sampling rates: every one of the 78 recordings has `sampling_rates_hz=10.1725` (`10.17 Hz`), verified from its matching `*_nirs.json` file.
 - Device metadata: NIRx Medizintechnik GmbH NIRSport2; wavelengths 760 and 850 nm; raw continuous-wave intensity.
@@ -44,7 +44,7 @@ dataset_description.json
 README
 participants.tsv
 participants.json
-task-unknown_events.json
+task-stroop_events.json
 code/
 derivatives/fnirs-montage/
 derivatives/neuralreport/

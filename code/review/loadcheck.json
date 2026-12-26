@@ -4,7 +4,7 @@
  "checked": 78,
  "files": [
   {
-   "file": "sub-01/nirs/sub-01_task-unknown_run-1_nirs.snirf",
+   "file": "sub-01/nirs/sub-01_task-stroop_run-1_nirs.snirf",
    "warnings": [],
    "n_ch": 40,
    "types": {
@@ -29,7 +29,7 @@
    "problems": []
   },
   {
-   "file": "sub-01/nirs/sub-01_task-unknown_run-2_nirs.snirf",
+   "file": "sub-01/nirs/sub-01_task-stroop_run-2_nirs.snirf",
    "warnings": [],
    "n_ch": 40,
    "types": {
@@ -54,7 +54,7 @@
    "problems": []
   },
   {
-   "file": "sub-02/nirs/sub-02_task-unknown_run-1_nirs.snirf",
+   "file": "sub-02/nirs/sub-02_task-stroop_run-1_nirs.snirf",
    "warnings": [],
    "n_ch": 40,
    "types": {
@@ -79,7 +79,7 @@
    "problems": []
   },
   {
-   "file": "sub-02/nirs/sub-02_task-unknown_run-2_nirs.snirf",
+   "file": "sub-02/nirs/sub-02_task-stroop_run-2_nirs.snirf",
    "warnings": [],
    "n_ch": 40,
    "types": {
@@ -104,7 +104,7 @@
    "problems": []
   },
   {
-   "file": "sub-03/nirs/sub-03_task-unknown_run-1_nirs.snirf",
+   "file": "sub-03/nirs/sub-03_task-stroop_run-1_nirs.snirf",
    "warnings": [],
    "n_ch": 40,
    "types": {
@@ -129,7 +129,7 @@
    "problems": []
   },
   {
-   "file": "sub-03/nirs/sub-03_task-unknown_run-2_nirs.snirf",
+   "file": "sub-03/nirs/sub-03_task-stroop_run-2_nirs.snirf",
    "warnings": [],
    "n_ch": 40,
    "types": {
@@ -154,7 +154,7 @@
    "problems": []
   },
   {
-   "file": "sub-04/nirs/sub-04_task-unknown_run-1_nirs.snirf",
+   "file": "sub-04/nirs/sub-04_task-stroop_run-1_nirs.snirf",
    "warnings": [],
    "n_ch": 40,
    "types": {
@@ -179,7 +179,7 @@
    "problems": []
   },
   {
-   "file": "sub-04/nirs/sub-04_task-unknown_run-2_nirs.snirf",
+   "file": "sub-04/nirs/sub-04_task-stroop_run-2_nirs.snirf",
    "warnings": [],
    "n_ch": 40,
    "types": {
@@ -204,7 +204,7 @@
    "problems": []
   },
   {
-   "file": "sub-05/nirs/sub-05_task-unknown_run-1_nirs.snirf",
+   "file": "sub-05/nirs/sub-05_task-stroop_run-1_nirs.snirf",
    "warnings": [
     "Limited 1 annotation(s) that were expanding outside the data range."
    ],
@@ -231,7 +231,7 @@
    "problems": []
   },
   {
-   "file": "sub-05/nirs/sub-05_task-unknown_run-2_nirs.snirf",
+   "file": "sub-05/nirs/sub-05_task-stroop_run-2_nirs.snirf",
    "warnings": [
     "Limited 1 annotation(s) that were expanding outside the data range."
    ],
@@ -258,7 +258,7 @@
    "problems": []
   },
   {
-   "file": "sub-06/nirs/sub-06_task-unknown_run-1_nirs.snirf",
+   "file": "sub-06/nirs/sub-06_task-stroop_run-1_nirs.snirf",
    "warnings": [],
    "n_ch": 40,
    "types": {
@@ -283,7 +283,7 @@
    "problems": []
   },
   {
-   "file": "sub-06/nirs/sub-06_task-unknown_run-2_nirs.snirf",
+   "file": "sub-06/nirs/sub-06_task-stroop_run-2_nirs.snirf",
    "warnings": [],
    "n_ch": 40,
    "types": {
@@ -308,7 +308,7 @@
    "problems": []
   },
   {
-   "file": "sub-07/nirs/sub-07_task-unknown_run-1_nirs.snirf",
+   "file": "sub-07/nirs/sub-07_task-stroop_run-1_nirs.snirf",
    "warnings": [
     "Limited 1 annotation(s) that were expanding outside the data range."
    ],
@@ -335,7 +335,7 @@
    "problems": []
   },
   {
-   "file": "sub-07/nirs/sub-07_task-unknown_run-2_nirs.snirf",
+   "file": "sub-07/nirs/sub-07_task-stroop_run-2_nirs.snirf",
    "warnings": [
     "Limited 1 annotation(s) that were expanding outside the data range."
    ],
@@ -362,7 +362,7 @@
    "problems": []
   },
   {
-   "file": "sub-08/nirs/sub-08_task-unknown_run-1_nirs.snirf",
+   "file": "sub-08/nirs/sub-08_task-stroop_run-1_nirs.snirf",
    "warnings": [],
    "n_ch": 40,
    "types": {
@@ -387,7 +387,7 @@
    "problems": []
   },
   {
-   "file": "sub-08/nirs/sub-08_task-unknown_run-2_nirs.snirf",
+   "file": "sub-08/nirs/sub-08_task-stroop_run-2_nirs.snirf",
    "warnings": [],
    "n_ch": 40,
    "types": {
@@ -412,7 +412,7 @@
    "problems": []
   },
   {
-   "file": "sub-09/nirs/sub-09_task-unknown_run-1_nirs.snirf",
+   "file": "sub-09/nirs/sub-09_task-stroop_run-1_nirs.snirf",
    "warnings": [],
    "n_ch": 40,
    "types": {
@@ -437,7 +437,7 @@
    "problems": []
   },
   {
-   "file": "sub-09/nirs/sub-09_task-unknown_run-2_nirs.snirf",
+   "file": "sub-09/nirs/sub-09_task-stroop_run-2_nirs.snirf",
    "warnings": [],
    "n_ch": 40,
    "types": {
@@ -462,7 +462,7 @@
    "problems": []
   },
   {
-   "file": "sub-10/nirs/sub-10_task-unknown_run-1_nirs.snirf",
+   "file": "sub-10/nirs/sub-10_task-stroop_run-1_nirs.snirf",
    "warnings": [],
    "n_ch": 40,
    "types": {
@@ -487,7 +487,7 @@
    "problems": []
   },
   {
-   "file": "sub-10/nirs/sub-10_task-unknown_run-2_nirs.snirf",
+   "file": "sub-10/nirs/sub-10_task-stroop_run-2_nirs.snirf",
    "warnings": [],
    "n_ch": 40,
    "types": {
@@ -512,7 +512,7 @@
    "problems": []
   },
   {
-   "file": "sub-11/nirs/sub-11_task-unknown_run-1_nirs.snirf",
+   "file": "sub-11/nirs/sub-11_task-stroop_run-1_nirs.snirf",
    "warnings": [],
    "n_ch": 40,
    "types": {
@@ -537,7 +537,7 @@
    "problems": []
   },
   {
-   "file": "sub-11/nirs/sub-11_task-unknown_run-2_nirs.snirf",
+   "file": "sub-11/nirs/sub-11_task-stroop_run-2_nirs.snirf",
    "warnings": [],
    "n_ch": 40,
    "types": {
@@ -562,7 +562,7 @@
    "problems": []
   },
   {
-   "file": "sub-12/nirs/sub-12_task-unknown_run-1_nirs.snirf",
+   "file": "sub-12/nirs/sub-12_task-stroop_run-1_nirs.snirf",
    "warnings": [],
    "n_ch": 40,
    "types": {
@@ -587,7 +587,7 @@
    "problems": []
   },
   {
-   "file": "sub-12/nirs/sub-12_task-unknown_run-2_nirs.snirf",
+   "file": "sub-12/nirs/sub-12_task-stroop_run-2_nirs.snirf",
    "warnings": [],
    "n_ch": 40,
    "types": {
@@ -612,7 +612,7 @@
    "problems": []
   },
   {
-   "file": "sub-13/nirs/sub-13_task-unknown_run-1_nirs.snirf",
+   "file": "sub-13/nirs/sub-13_task-stroop_run-1_nirs.snirf",
    "warnings": [],
    "n_ch": 40,
    "types": {
@@ -637,7 +637,7 @@
    "problems": []
   },
   {
-   "file": "sub-13/nirs/sub-13_task-unknown_run-2_nirs.snirf",
+   "file": "sub-13/nirs/sub-13_task-stroop_run-2_nirs.snirf",
    "warnings": [
     "Limited 1 annotation(s) that were expanding outside the data range."
    ],
@@ -664,7 +664,7 @@
    "problems": []
   },
   {
-   "file": "sub-14/nirs/sub-14_task-unknown_run-1_nirs.snirf",
+   "file": "sub-14/nirs/sub-14_task-stroop_run-1_nirs.snirf",
    "warnings": [
     "Limited 1 annotation(s) that were expanding outside the data range."
    ],
@@ -691,7 +691,7 @@
    "problems": []
   },
   {
-   "file": "sub-14/nirs/sub-14_task-unknown_run-2_nirs.snirf",
+   "file": "sub-14/nirs/sub-14_task-stroop_run-2_nirs.snirf",
    "warnings": [],
    "n_ch": 40,
    "types": {
@@ -716,7 +716,7 @@
    "problems": []
   },
   {
-   "file": "sub-15/nirs/sub-15_task-unknown_run-1_nirs.snirf",
+   "file": "sub-15/nirs/sub-15_task-stroop_run-1_nirs.snirf",
    "warnings": [],
    "n_ch": 40,
    "types": {
@@ -741,7 +741,7 @@
    "problems": []
   },
   {
-   "file": "sub-15/nirs/sub-15_task-unknown_run-2_nirs.snirf",
+   "file": "sub-15/nirs/sub-15_task-stroop_run-2_nirs.snirf",
    "warnings": [],
    "n_ch": 40,
    "types": {
@@ -766,7 +766,7 @@
    "problems": []
   },
   {
-   "file": "sub-16/nirs/sub-16_task-unknown_run-1_nirs.snirf",
+   "file": "sub-16/nirs/sub-16_task-stroop_run-1_nirs.snirf",
    "warnings": [],
    "n_ch": 40,
    "types": {
@@ -791,7 +791,7 @@
    "problems": []
   },
   {
-   "file": "sub-16/nirs/sub-16_task-unknown_run-2_nirs.snirf",
+   "file": "sub-16/nirs/sub-16_task-stroop_run-2_nirs.snirf",
    "warnings": [],
    "n_ch": 40,
    "types": {
@@ -816,7 +816,7 @@
    "problems": []
   },
   {
-   "file": "sub-17/nirs/sub-17_task-unknown_run-1_nirs.snirf",
+   "file": "sub-17/nirs/sub-17_task-stroop_run-1_nirs.snirf",
    "warnings": [],
    "n_ch": 40,
    "types": {
@@ -841,7 +841,7 @@
    "problems": []
   },
   {
-   "file": "sub-17/nirs/sub-17_task-unknown_run-2_nirs.snirf",
+   "file": "sub-17/nirs/sub-17_task-stroop_run-2_nirs.snirf",
    "warnings": [],
    "n_ch": 40,
    "types": {
@@ -866,7 +866,7 @@
    "problems": []
   },
   {
-   "file": "sub-18/nirs/sub-18_task-unknown_run-1_nirs.snirf",
+   "file": "sub-18/nirs/sub-18_task-stroop_run-1_nirs.snirf",
    "warnings": [],
    "n_ch": 40,
    "types": {
@@ -891,7 +891,7 @@
    "problems": []
   },
   {
-   "file": "sub-18/nirs/sub-18_task-unknown_run-2_nirs.snirf",
+   "file": "sub-18/nirs/sub-18_task-stroop_run-2_nirs.snirf",
    "warnings": [
     "Limited 1 annotation(s) that were expanding outside the data range."
    ],
@@ -918,7 +918,7 @@
    "problems": []
   },
   {
-   "file": "sub-19/nirs/sub-19_task-unknown_run-1_nirs.snirf",
+   "file": "sub-19/nirs/sub-19_task-stroop_run-1_nirs.snirf",
    "warnings": [],
    "n_ch": 40,
    "types": {
@@ -943,7 +943,7 @@
    "problems": []
   },
   {
-   "file": "sub-19/nirs/sub-19_task-unknown_run-2_nirs.snirf",
+   "file": "sub-19/nirs/sub-19_task-stroop_run-2_nirs.snirf",
    "warnings": [],
    "n_ch": 40,
    "types": {
@@ -968,7 +968,7 @@
    "problems": []
   },
   {
-   "file": "sub-20/nirs/sub-20_task-unknown_run-1_nirs.snirf",
+   "file": "sub-20/nirs/sub-20_task-stroop_run-1_nirs.snirf",
    "warnings": [],
    "n_ch": 40,
    "types": {
@@ -993,7 +993,7 @@
    "problems": []
   },
   {
-   "file": "sub-20/nirs/sub-20_task-unknown_run-2_nirs.snirf",
+   "file": "sub-20/nirs/sub-20_task-stroop_run-2_nirs.snirf",
    "warnings": [],
    "n_ch": 40,
    "types": {
@@ -1018,7 +1018,7 @@
    "problems": []
   },
   {
-   "file": "sub-21/nirs/sub-21_task-unknown_run-1_nirs.snirf",
+   "file": "sub-21/nirs/sub-21_task-stroop_run-1_nirs.snirf",
    "warnings": [],
    "n_ch": 40,
    "types": {
@@ -1043,7 +1043,7 @@
    "problems": []
   },
   {
-   "file": "sub-21/nirs/sub-21_task-unknown_run-2_nirs.snirf",
+   "file": "sub-21/nirs/sub-21_task-stroop_run-2_nirs.snirf",
    "warnings": [
     "Limited 1 annotation(s) that were expanding outside the data range."
    ],
@@ -1070,7 +1070,7 @@
    "problems": []
   },
   {
-   "file": "sub-22/nirs/sub-22_task-unknown_run-1_nirs.snirf",
+   "file": "sub-22/nirs/sub-22_task-stroop_run-1_nirs.snirf",
    "warnings": [
     "Limited 1 annotation(s) that were expanding outside the data range."
    ],
@@ -1097,7 +1097,7 @@
    "problems": []
   },
   {
-   "file": "sub-22/nirs/sub-22_task-unknown_run-2_nirs.snirf",
+   "file": "sub-22/nirs/sub-22_task-stroop_run-2_nirs.snirf",
    "warnings": [
     "Limited 1 annotation(s) that were expanding outside the data range."
    ],
@@ -1124,7 +1124,7 @@
    "problems": []
   },
   {
-   "file": "sub-23/nirs/sub-23_task-unknown_run-1_nirs.snirf",
+   "file": "sub-23/nirs/sub-23_task-stroop_run-1_nirs.snirf",
    "warnings": [
     "Limited 1 annotation(s) that were expanding outside the data range."
    ],
@@ -1151,7 +1151,7 @@
    "problems": []
   },
   {
-   "file": "sub-23/nirs/sub-23_task-unknown_run-2_nirs.snirf",
+   "file": "sub-23/nirs/sub-23_task-stroop_run-2_nirs.snirf",
    "warnings": [],
    "n_ch": 40,
    "types": {
@@ -1176,7 +1176,7 @@
    "problems": []
   },
   {
-   "file": "sub-24/nirs/sub-24_task-unknown_run-1_nirs.snirf",
+   "file": "sub-24/nirs/sub-24_task-stroop_run-1_nirs.snirf",
    "warnings": [
     "Limited 1 annotation(s) that were expanding outside the data range."
    ],
@@ -1203,7 +1203,7 @@
    "problems": []
   },
   {
-   "file": "sub-24/nirs/sub-24_task-unknown_run-2_nirs.snirf",
+   "file": "sub-24/nirs/sub-24_task-stroop_run-2_nirs.snirf",
    "warnings": [
     "Limited 1 annotation(s) that were expanding outside the data range."
    ],
@@ -1230,7 +1230,7 @@
    "problems": []
   },
   {
-   "file": "sub-25/nirs/sub-25_task-unknown_run-1_nirs.snirf",
+   "file": "sub-25/nirs/sub-25_task-stroop_run-1_nirs.snirf",
    "warnings": [],
    "n_ch": 40,
    "types": {
@@ -1255,7 +1255,7 @@
    "problems": []
   },
   {
-   "file": "sub-25/nirs/sub-25_task-unknown_run-2_nirs.snirf",
+   "file": "sub-25/nirs/sub-25_task-stroop_run-2_nirs.snirf",
    "warnings": [],
    "n_ch": 40,
    "types": {
@@ -1280,7 +1280,7 @@
    "problems": []
   },
   {
-   "file": "sub-26/nirs/sub-26_task-unknown_run-1_nirs.snirf",
+   "file": "sub-26/nirs/sub-26_task-stroop_run-1_nirs.snirf",
    "warnings": [
     "Limited 1 annotation(s) that were expanding outside the data range."
    ],
@@ -1307,7 +1307,7 @@
    "problems": []
   },
   {
-   "file": "sub-26/nirs/sub-26_task-unknown_run-2_nirs.snirf",
+   "file": "sub-26/nirs/sub-26_task-stroop_run-2_nirs.snirf",
    "warnings": [
     "Limited 1 annotation(s) that were expanding outside the data range."
    ],
@@ -1334,7 +1334,7 @@
    "problems": []
   },
   {
-   "file": "sub-27/nirs/sub-27_task-unknown_run-1_nirs.snirf",
+   "file": "sub-27/nirs/sub-27_task-stroop_run-1_nirs.snirf",
    "warnings": [
     "Limited 1 annotation(s) that were expanding outside the data range."
    ],
@@ -1361,7 +1361,7 @@
    "problems": []
   },
   {
-   "file": "sub-27/nirs/sub-27_task-unknown_run-2_nirs.snirf",
+   "file": "sub-27/nirs/sub-27_task-stroop_run-2_nirs.snirf",
    "warnings": [
     "Limited 1 annotation(s) that were expanding outside the data range."
    ],
@@ -1388,7 +1388,7 @@
    "problems": []
   },
   {
-   "file": "sub-28/nirs/sub-28_task-unknown_run-1_nirs.snirf",
+   "file": "sub-28/nirs/sub-28_task-stroop_run-1_nirs.snirf",
    "warnings": [],
    "n_ch": 40,
    "types": {
@@ -1413,7 +1413,7 @@
    "problems": []
   },
   {
-   "file": "sub-28/nirs/sub-28_task-unknown_run-2_nirs.snirf",
+   "file": "sub-28/nirs/sub-28_task-stroop_run-2_nirs.snirf",
    "warnings": [],
    "n_ch": 40,
    "types": {
@@ -1438,7 +1438,7 @@
    "problems": []
   },
   {
-   "file": "sub-29/nirs/sub-29_task-unknown_run-1_nirs.snirf",
+   "file": "sub-29/nirs/sub-29_task-stroop_run-1_nirs.snirf",
    "warnings": [],
    "n_ch": 40,
    "types": {
@@ -1463,7 +1463,7 @@
    "problems": []
   },
   {
-   "file": "sub-29/nirs/sub-29_task-unknown_run-2_nirs.snirf",
+   "file": "sub-29/nirs/sub-29_task-stroop_run-2_nirs.snirf",
    "warnings": [],
    "n_ch": 40,
    "types": {
@@ -1488,7 +1488,7 @@
    "problems": []
   },
   {
-   "file": "sub-30/nirs/sub-30_task-unknown_run-1_nirs.snirf",
+   "file": "sub-30/nirs/sub-30_task-stroop_run-1_nirs.snirf",
    "warnings": [
     "Limited 1 annotation(s) that were expanding outside the data range."
    ],
@@ -1515,7 +1515,7 @@
    "problems": []
   },
   {
-   "file": "sub-30/nirs/sub-30_task-unknown_run-2_nirs.snirf",
+   "file": "sub-30/nirs/sub-30_task-stroop_run-2_nirs.snirf",
    "warnings": [],
    "n_ch": 40,
    "types": {
@@ -1540,7 +1540,7 @@
    "problems": []
   },
   {
-   "file": "sub-31/nirs/sub-31_task-unknown_run-1_nirs.snirf",
+   "file": "sub-31/nirs/sub-31_task-stroop_run-1_nirs.snirf",
    "warnings": [
     "Limited 1 annotation(s) that were expanding outside the data range."
    ],
@@ -1567,7 +1567,7 @@
    "problems": []
   },
   {
-   "file": "sub-31/nirs/sub-31_task-unknown_run-2_nirs.snirf",
+   "file": "sub-31/nirs/sub-31_task-stroop_run-2_nirs.snirf",
    "warnings": [],
    "n_ch": 40,
    "types": {
@@ -1592,7 +1592,7 @@
    "problems": []
   },
   {
-   "file": "sub-32/nirs/sub-32_task-unknown_run-1_nirs.snirf",
+   "file": "sub-32/nirs/sub-32_task-stroop_run-1_nirs.snirf",
    "warnings": [],
    "n_ch": 40,
    "types": {
@@ -1617,7 +1617,7 @@
    "problems": []
   },
   {
-   "file": "sub-32/nirs/sub-32_task-unknown_run-2_nirs.snirf",
+   "file": "sub-32/nirs/sub-32_task-stroop_run-2_nirs.snirf",
    "warnings": [],
    "n_ch": 40,
    "types": {
@@ -1642,7 +1642,7 @@
    "problems": []
   },
   {
-   "file": "sub-33/nirs/sub-33_task-unknown_run-1_nirs.snirf",
+   "file": "sub-33/nirs/sub-33_task-stroop_run-1_nirs.snirf",
    "warnings": [],
    "n_ch": 40,
    "types": {
@@ -1667,7 +1667,7 @@
    "problems": []
   },
   {
-   "file": "sub-33/nirs/sub-33_task-unknown_run-2_nirs.snirf",
+   "file": "sub-33/nirs/sub-33_task-stroop_run-2_nirs.snirf",
    "warnings": [],
    "n_ch": 40,
    "types": {
@@ -1692,7 +1692,7 @@
    "problems": []
   },
   {
-   "file": "sub-34/nirs/sub-34_task-unknown_run-1_nirs.snirf",
+   "file": "sub-34/nirs/sub-34_task-stroop_run-1_nirs.snirf",
    "warnings": [
     "Limited 1 annotation(s) that were expanding outside the data range."
    ],
@@ -1719,7 +1719,7 @@
    "problems": []
   },
   {
-   "file": "sub-34/nirs/sub-34_task-unknown_run-2_nirs.snirf",
+   "file": "sub-34/nirs/sub-34_task-stroop_run-2_nirs.snirf",
    "warnings": [],
    "n_ch": 40,
    "types": {
@@ -1744,7 +1744,7 @@
    "problems": []
   },
   {
-   "file": "sub-35/nirs/sub-35_task-unknown_run-1_nirs.snirf",
+   "file": "sub-35/nirs/sub-35_task-stroop_run-1_nirs.snirf",
    "warnings": [
     "Limited 1 annotation(s) that were expanding outside the data range."
    ],
@@ -1771,7 +1771,7 @@
    "problems": []
   },
   {
-   "file": "sub-35/nirs/sub-35_task-unknown_run-2_nirs.snirf",
+   "file": "sub-35/nirs/sub-35_task-stroop_run-2_nirs.snirf",
    "warnings": [
     "Limited 1 annotation(s) that were expanding outside the data range."
    ],
@@ -1798,7 +1798,7 @@
    "problems": []
   },
   {
-   "file": "sub-36/nirs/sub-36_task-unknown_run-1_nirs.snirf",
+   "file": "sub-36/nirs/sub-36_task-stroop_run-1_nirs.snirf",
    "warnings": [
     "Limited 1 annotation(s) that were expanding outside the data range."
    ],
@@ -1825,7 +1825,7 @@
    "problems": []
   },
   {
-   "file": "sub-36/nirs/sub-36_task-unknown_run-2_nirs.snirf",
+   "file": "sub-36/nirs/sub-36_task-stroop_run-2_nirs.snirf",
    "warnings": [
     "Limited 1 annotation(s) that were expanding outside the data range."
    ],
@@ -1852,7 +1852,7 @@
    "problems": []
   },
   {
-   "file": "sub-37/nirs/sub-37_task-unknown_run-1_nirs.snirf",
+   "file": "sub-37/nirs/sub-37_task-stroop_run-1_nirs.snirf",
    "warnings": [],
    "n_ch": 40,
    "types": {
@@ -1877,7 +1877,7 @@
    "problems": []
   },
   {
-   "file": "sub-37/nirs/sub-37_task-unknown_run-2_nirs.snirf",
+   "file": "sub-37/nirs/sub-37_task-stroop_run-2_nirs.snirf",
    "warnings": [
     "Limited 1 annotation(s) that were expanding outside the data range."
    ],
@@ -1904,7 +1904,7 @@
    "problems": []
   },
   {
-   "file": "sub-38/nirs/sub-38_task-unknown_run-1_nirs.snirf",
+   "file": "sub-38/nirs/sub-38_task-stroop_run-1_nirs.snirf",
    "warnings": [],
    "n_ch": 40,
    "types": {
@@ -1929,7 +1929,7 @@
    "problems": []
   },
   {
-   "file": "sub-38/nirs/sub-38_task-unknown_run-2_nirs.snirf",
+   "file": "sub-38/nirs/sub-38_task-stroop_run-2_nirs.snirf",
    "warnings": [
     "Limited 1 annotation(s) that were expanding outside the data range."
    ],
@@ -1956,7 +1956,7 @@
    "problems": []
   },
   {
-   "file": "sub-39/nirs/sub-39_task-unknown_run-1_nirs.snirf",
+   "file": "sub-39/nirs/sub-39_task-stroop_run-1_nirs.snirf",
    "warnings": [
     "Limited 1 annotation(s) that were expanding outside the data range."
    ],
@@ -1983,7 +1983,7 @@
    "problems": []
   },
   {
-   "file": "sub-39/nirs/sub-39_task-unknown_run-2_nirs.snirf",
+   "file": "sub-39/nirs/sub-39_task-stroop_run-2_nirs.snirf",
    "warnings": [],
    "n_ch": 40,
    "types": {

@@ -1,4 +1,5 @@
 {
+ "task": "stroop",
  "name": "Prefrontal fNIRS Recordings During Stroop Stress Before and After tACS or Sham Stimulation",
  "exclude_regex": "/S27/\\d{4}-\\d\\d-\\d\\d\\.zip!\\d{4}-\\d\\d-\\d\\d_00[146]/",
  "known_gaps": [

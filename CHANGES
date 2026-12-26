@@ -1,3 +1,8 @@
+1.0.26	2026-12-26
+  - Task label changed from "unknown" to "stroop" in file names, TaskName and the tables that list the recordings; the associated paper (doi:10.1371/journal.pone.0319702) names the Stroop Color-Word Task. No signal or event value changed.
+  - README: added the task description and stated what the release does not document.
+  - code/: removed notes that referred to unrelated datasets and corrected the dataset title in code/README.
+
 1.0.25	2026-12-26
   - derivatives/neuralreport: removed internal tier labels from the quality-control report (HTML and summary.json); no recording, channel or event file changed.
   - LICENSE regenerated as the official CC-BY-4.0 text for publication.

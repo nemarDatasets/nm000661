@@ -41,7 +41,7 @@
  "layout_main_share": 1.0,
  "outlier_recordings": [
   {
-   "file": "sub-02/nirs/sub-02_task-unknown_run-2_nirs.snirf",
+   "file": "sub-02/nirs/sub-02_task-stroop_run-2_nirs.snirf",
    "subject": "02",
    "why": [
     "low SCI (z=-4.08)"

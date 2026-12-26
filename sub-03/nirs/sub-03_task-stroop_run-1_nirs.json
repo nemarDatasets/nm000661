@@ -1,0 +1,12 @@
+{
+  "TaskName": "stroop",
+  "SamplingFrequency": 10.1725,
+  "NIRSChannelCount": 40,
+  "NIRSSourceOptodeCount": 8,
+  "NIRSDetectorOptodeCount": 7,
+  "RecordingDuration": 1005.75,
+  "RecordingType": "continuous",
+  "Manufacturer": "NIRx Medizintechnik GmbH",
+  "ManufacturersModelName": "NIRSport2",
+  "NIRSPlacementScheme": "montage relative to the 10-20 system, with reference to Fpz, over prefrontal cortex (see README)"
+}

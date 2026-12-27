@@ -1,4 +1,6 @@
 1.0.28	2026-12-26
+  - Marked 12 channel series with almost no light bad (S1_D1 and S1_D2 at 850 nm in sub-25, sub-26 and sub-27) and described them in README.md (2026-12-27).
+  - Replaced a project name in code/pipeline/fnirs_deposit.sh with a placeholder.
   - Rebuilt the 78 SNIRF files with BIDS participant labels and fixed date and time placeholders. Preserved the signal, time and stimulus arrays.
   - Refreshed NeuralReport and removed repository-specific links from the conversion utilities.
   - Clarified archive selection and the CC-BY-4.0 declaration in the DataCite record for 10.6084/m9.figshare.28309157.v1.

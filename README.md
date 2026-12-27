@@ -20,6 +20,10 @@ The paper reports 10.17 Hz acquisition with a NIRSport2. The NIRS sidecars give 
 
 The conversion retained the signal samples and time vectors. SNIRF subject labels follow the BIDS labels. All SNIRF files use the same standard placeholder date and midnight time. These values carry no information about the order of visits. Use the relative time vectors and event onsets.
 
+## Channel status
+
+Twelve channel series are marked `bad` in `*_channels.tsv`: `S1_D1` and `S1_D2` at 850 nm in both runs of `sub-25`, `sub-26` and `sub-27`. Their median intensity is below 0.1 % of the median channel in the same recording, so they contain almost no light and mostly noise. No other series is below this limit. The signals are unchanged.
+
 ## Ethics
 
 From the Participants section of the paper linked above,

@@ -22,7 +22,14 @@ The conversion retained the signal samples and time vectors. SNIRF subject label
 
 ## Channel status
 
-Twelve channel series are marked `bad` in `*_channels.tsv`: `S1_D1` and `S1_D2` at 850 nm in both runs of `sub-25`, `sub-26` and `sub-27`. Their median intensity is below 0.1 % of the median channel in the same recording, so they contain almost no light and mostly noise. No other series is below this limit. The signals are unchanged.
+Fourteen channel series are marked `bad` in `*_channels.tsv`; the signals are unchanged. A series is marked if it is below 0.1 % of the median channel in the same recording, or below 1 % without a visible heartbeat.
+
+- `S1_D1` and `S1_D2` at 850 nm in both runs of `sub-25`, `sub-26` and `sub-27`: below 0.1 %, almost no light and mostly noise. No other series is below this limit.
+- `S7_D7` at 760 nm in `sub-06` run-1 and `S6_D5` at 760 nm in `sub-16` run-2: 0.6 and 0.5 %, no heartbeat.
+
+Seven more series are below 1 % but show a heartbeat, so they stay `good`: `S1_D1` and `S7_D7` at 760 nm in `sub-02` run-2, `S6_D5` at 760 nm in `sub-16` run-1, `sub-18` run-2 and `sub-39` run-1, `S6_D5` at 850 nm in `sub-18` run-2, and `S3_D2` at 760 nm in `sub-38` run-1.
+
+`sub-17` run-1 is usable only until about minute 11. All events lie before that point, and all channels are good up to there. Afterwards the light changes abruptly and stays so for the remaining 23 minutes: most channels are dark and four are at their upper limit. Cut this part before computing averages over the whole recording. `sub-02` run-2 and `sub-09` run-2 change in a similar way in about the last half minute and the last two minutes, after their last event.
 
 ## Ethics
 

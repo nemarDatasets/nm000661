@@ -1,3 +1,5 @@
+[![DOI](https://img.shields.io/badge/DOI-10.82901%2Fnemar.nm000661-blue)](https://doi.org/10.82901/nemar.nm000661)
+
 # Prefrontal fNIRS during a Stroop stress task in a study of tACS and sham stimulation
 
 This BIDS-NIRS release contains raw prefrontal fNIRS intensities recorded during the Stroop Color-Word Task in a study of stress before and after tACS or sham stimulation.

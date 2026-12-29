@@ -2,8 +2,8 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "Prefrontal fNIRS during a Stroop stress task in a study of tACS and sham stimulation",
-  "description": "Raw prefrontal functional near-infrared spectroscopy (fNIRS) recordings from 39 participants performing the Stroop Color-Word Task as a psychological stress paradigm. Each participant has two recordings, collected in a study of transcranial alternating current stimulation (tACS) versus sham stimulation. Data are provided in BIDS-NIRS format, converted from the original Figshare SNIRF release, with event markers and channel quality annotations.",
-  "methods_description": "Continuous-wave fNIRS was recorded with a NIRSport2 (NIRx) at about 10.17 Hz using eight sources and seven detectors over the prefrontal cortex, giving 20 source-detector pairs and 40 intensity channels at 760 and 850 nm. Participants performed the Stroop Color-Word Task, and recordings were converted from SNIRF to BIDS-NIRS with channels of very low signal marked as bad.",
+  "description": "Raw prefrontal functional near-infrared spectroscopy (fNIRS) recordings acquired during a Stroop Color-Word stress task in a study of transcranial alternating current stimulation (tACS) versus sham stimulation. The BIDS-NIRS release contains 78 continuous-wave SNIRF recordings from 39 participants, two runs each, with 40 channels over the prefrontal cortex at 760 and 850 nm. Channel quality annotations and event markers are included.",
+  "methods_description": "Recordings were acquired with a NIRSport2 system at about 10.17 Hz using eight sources and seven detectors (20 source-detector pairs, 40 intensity channels) over the prefrontal cortex at 760 and 850 nm. Participants performed the Stroop Color-Word task before and after tACS or sham stimulation. Original SNIRF files from Figshare were converted to BIDS-NIRS, and low-signal channels were flagged as bad without altering the signals.",
   "license": "CC-BY-4.0",
   "dataset_type": "raw",
   "authors": {
@@ -14,21 +14,21 @@
       "term": "fNIRS"
     },
     {
-      "term": "Stroop task"
+      "term": "Spectroscopy, Near-Infrared",
+      "subject_scheme": "MeSH",
+      "value_uri": "http://id.nlm.nih.gov/mesh/D019265"
     },
     {
       "term": "transcranial alternating current stimulation"
+    },
+    {
+      "term": "Stroop task"
     },
     {
       "term": "psychological stress"
     },
     {
       "term": "prefrontal cortex"
-    },
-    {
-      "term": "Spectroscopy, Near-Infrared",
-      "subject_scheme": "MeSH",
-      "value_uri": "http://id.nlm.nih.gov/mesh/D019265"
     }
   ],
   "related_identifiers": [
@@ -65,7 +65,7 @@
     "nirs"
   ],
   "sizes": [
-    "1.86 GB (233 files)"
+    "160 MB (79 files)"
   ],
   "formats": [
     ".html",
@@ -78,5 +78,5 @@
     ".txt",
     ".yml"
   ],
-  "source_hash": "a533483f66474388f8b06dbe0cf1bc79f750bb7e36a80dd5585457fbf0fd715f"
+  "source_hash": "b13eafd1225e217c2d290ca3b19ac1d71d58ee2ac697a302bb8e6a9f50ce7e1e"
 }

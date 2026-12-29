@@ -1,5 +1,5 @@
 {
-  "Name": "tACS and Sham Data.zip (Khan et al., 2025)",
+  "Name": "Prefrontal fNIRS during a Stroop stress task in a study of tACS and sham stimulation",
   "BIDSVersion": "1.10.0",
   "DatasetType": "raw",
   "License": "CC-BY-4.0",
@@ -31,5 +31,5 @@
   "Funding": [
     "American University of Sharjah, FRG-23-C-E05"
   ],
-  "Version": "1.0.28"
+  "Version": "1.0.29"
 }

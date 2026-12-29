@@ -1,6 +1,6 @@
 {
   "task": "stroop",
-  "name": "tACS and Sham Data.zip (Khan et al., 2025)",
+  "name": "Prefrontal fNIRS during a Stroop stress task in a study of tACS and sham stimulation",
   "exclude_regex": "/S27/\\d{4}-\\d\\d-\\d\\d\\.zip!\\d{4}-\\d\\d-\\d\\d_00[146]/",
   "known_gaps": [
     "Three recordings in a nested day archive lack participant assignments. Other members duplicate recordings already included.",

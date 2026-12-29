@@ -1,3 +1,7 @@
+1.0.29	2026-12-28
+  - Name and README title now describe the data; the title at the source is in the README.
+  - README: licence statement with version, record, date of reading and licence text; number of SNIRF files stated. No recording changed.
+
 1.0.28	2026-12-26
   - Marked 2 more channel series bad (S7_D7 760 nm in sub-06 run-1, S6_D5 760 nm in sub-16 run-2); README names 7 dark series with a heartbeat and the unusable end of sub-17 run-1 (2026-12-28). No recording changed.
   - Marked 12 channel series with almost no light bad (S1_D1 and S1_D2 at 850 nm in sub-25, sub-26 and sub-27) (2026-12-27).

@@ -1,16 +1,18 @@
-# tACS and Sham Data.zip (Khan et al., 2025)
+# Prefrontal fNIRS during a Stroop stress task in a study of tACS and sham stimulation
 
 This BIDS-NIRS release contains raw prefrontal fNIRS intensities recorded during the Stroop Color-Word Task in a study of stress before and after tACS or sham stimulation.
 
 ## Source
 
-M. N. Afzal Khan (2025), *tACS and Sham Data.zip*, Figshare, version 1. https://doi.org/10.6084/m9.figshare.28309157.v1
+M. N. Afzal Khan (2025), *tACS and Sham Data.zip* (title at the source), Figshare, version 1. https://doi.org/10.6084/m9.figshare.28309157.v1
 
-The [DataCite record for this version](https://api.datacite.org/dois/10.6084/m9.figshare.28309157.v1) specifies Creative Commons Attribution 4.0 International (CC-BY-4.0). The Figshare API leaves its licence fields blank. The text in `LICENSE` follows the versioned DataCite record. Please cite the dataset and the [study by Khan et al.](https://doi.org/10.1371/journal.pone.0319702).
+The source dataset, DOI 10.6084/m9.figshare.28309157.v1 (version 1), is licensed under Creative Commons Attribution 4.0 International (CC BY 4.0). Its [DataCite record](https://api.datacite.org/dois/10.6084/m9.figshare.28309157.v1), read on 2026-12-29 (UTC), gives the licence identifier `cc-by-4.0` and the link to the [licence text](https://creativecommons.org/licenses/by/4.0/legalcode). This licence allows sharing the data, also in changed form, if the authors are credited and changes are indicated. The changes made here are described under "Acquisition and conversion", and this copy has the same licence (see `LICENSE`). An earlier check found the licence fields of the Figshare API empty, so this statement rests on the DataCite record.
+
+Please cite the dataset and the [study by Khan et al.](https://doi.org/10.1371/journal.pone.0319702).
 
 ## Scope and task labels
 
-The paper reports 40 participants. The archive contains 39 participant folders with two directly accessible SNIRF recordings each. All 78 recordings are represented here under 39 participant labels, with no session directories. The conversion excluded duplicate formats, archive copies and three recordings in a nested day archive that could not be assigned to a participant. Of 81 distinct candidate recordings, the 78 assigned runs account for the entire BIDS collection. Four additional files in the nested archive duplicated selected runs. The ZIP and paper are linked above.
+The paper reports 40 participants. The archive contains 39 participant folders with two directly accessible SNIRF recordings each. All 78 recordings are represented here under 39 participant labels, with no session directories. This version has exactly 78 SNIRF files, one per recording. The conversion excluded duplicate formats, archive copies and three recordings in a nested day archive that could not be assigned to a participant. Of 81 distinct candidate recordings, the 78 assigned runs account for the entire BIDS collection. Four additional files in the nested archive duplicated selected runs. The ZIP and paper are linked above.
 
 `task-stroop` denotes the stress task. Within each participant, `run-1` and `run-2` distinguish the two recordings. The folder structure does not establish stimulation group or which run preceded stimulation. The event tables retain 3,650 markers with 10-second durations. Values 1 through 5 in `trial_type` are source trigger codes with undocumented meanings.
 

@@ -1,6 +1,6 @@
 # NeuralReport Quality Control & Feasibility Report
 
-Automated signal quality and feasibility summary for `tACS and Sham Data.zip (Khan et al., 2025)`.
+Automated signal quality and feasibility summary for `Prefrontal fNIRS during a Stroop stress task in a study of tACS and sham stimulation`.
 
 - **QC Status**: PASSED
 - **Modality**: FNIRS

@@ -1,9 +1,9 @@
 {
   "version": "2.0",
   "pipeline_stage": "validated",
-  "title": "tACS and Sham Data.zip (Khan et al., 2025)",
-  "description": "This dataset contains raw prefrontal functional near-infrared spectroscopy (fNIRS) intensity recordings from 39 participants performing the Stroop Color-Word Task. Each participant has two recordings made in a study of psychological stress before and after transcranial alternating current stimulation (tACS) or sham stimulation. The data are organized in BIDS-NIRS format, with channel quality annotations and event markers.",
-  "methods_description": "Continuous-wave fNIRS was recorded with a NIRSport2 at about 10.17 Hz, using 8 sources and 7 detectors over the prefrontal cortex. This gave 20 source-detector pairs and 40 intensity channels at 760 and 850 nm. Participants performed the Stroop Color-Word Task as a stress paradigm, with event markers of 10 s duration. Source SNIRF files were converted to BIDS-NIRS, and channels with very low signal were flagged as bad without altering the signals.",
+  "title": "Prefrontal fNIRS during a Stroop stress task in a study of tACS and sham stimulation",
+  "description": "Raw prefrontal functional near-infrared spectroscopy (fNIRS) recordings from 39 participants performing the Stroop Color-Word Task as a psychological stress paradigm. Each participant has two recordings, collected in a study of transcranial alternating current stimulation (tACS) versus sham stimulation. Data are provided in BIDS-NIRS format, converted from the original Figshare SNIRF release, with event markers and channel quality annotations.",
+  "methods_description": "Continuous-wave fNIRS was recorded with a NIRSport2 (NIRx) at about 10.17 Hz using eight sources and seven detectors over the prefrontal cortex, giving 20 source-detector pairs and 40 intensity channels at 760 and 850 nm. Participants performed the Stroop Color-Word Task, and recordings were converted from SNIRF to BIDS-NIRS with channels of very low signal marked as bad.",
   "license": "CC-BY-4.0",
   "dataset_type": "raw",
   "authors": {
@@ -14,10 +14,10 @@
       "term": "fNIRS"
     },
     {
-      "term": "transcranial alternating current stimulation"
+      "term": "Stroop task"
     },
     {
-      "term": "Stroop task"
+      "term": "transcranial alternating current stimulation"
     },
     {
       "term": "psychological stress"
@@ -78,5 +78,5 @@
     ".txt",
     ".yml"
   ],
-  "source_hash": "f186d456aaccea7b76ee7b2aeac70662fe0e16b4768272656584f4a3a197a645"
+  "source_hash": "a533483f66474388f8b06dbe0cf1bc79f750bb7e36a80dd5585457fbf0fd715f"
 }
